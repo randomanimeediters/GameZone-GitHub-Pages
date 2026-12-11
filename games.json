@@ -1,0 +1,4147 @@
+[
+  {
+    "name": "altsingle",
+    "file": "altsingle.html",
+    "url": "games/altsingle.html"
+  },
+  {
+    "name": "capuchinsf",
+    "file": "capuchinsf.html",
+    "url": "games/capuchinsf.html"
+  },
+  {
+    "name": "10bullets",
+    "file": "cl10bullets.html",
+    "url": "games/cl10bullets.html"
+  },
+  {
+    "name": "10morebullets",
+    "file": "cl10morebullets.html",
+    "url": "games/cl10morebullets.html"
+  },
+  {
+    "name": "2048",
+    "file": "cl2048.html",
+    "url": "games/cl2048.html"
+  },
+  {
+    "name": "3dasheditor",
+    "file": "cl3dasheditor.html",
+    "url": "games/cl3dasheditor.html"
+  },
+  {
+    "name": "64in1nes",
+    "file": "cl64in1nes.html",
+    "url": "games/cl64in1nes.html"
+  },
+  {
+    "name": "90in1nes",
+    "file": "cl90in1nes.html",
+    "url": "games/cl90in1nes.html"
+  },
+  {
+    "name": "A Walk in The Forest (v1.0)",
+    "file": "clA Walk in The Forest (v1.0).html",
+    "url": "games/clA Walk in The Forest (v1.0).html"
+  },
+  {
+    "name": "aceattorneymilesedgeworth",
+    "file": "claceattorneymilesedgeworth.html",
+    "url": "games/claceattorneymilesedgeworth.html"
+  },
+  {
+    "name": "acecombat2",
+    "file": "clacecombat2.html",
+    "url": "games/clacecombat2.html"
+  },
+  {
+    "name": "Acko s Mach Bike Challenge (v1.0)",
+    "file": "clAcko_s Mach Bike Challenge (v1.0).html",
+    "url": "games/clAcko_s Mach Bike Challenge (v1.0).html"
+  },
+  {
+    "name": "Acko s Mach Bike Challenge (v10)",
+    "file": "clAcko_s Mach Bike Challenge (v10).html",
+    "url": "games/clAcko_s Mach Bike Challenge (v10).html"
+  },
+  {
+    "name": "advancewars",
+    "file": "cladvancewars.html",
+    "url": "games/cladvancewars.html"
+  },
+  {
+    "name": "advancewarsdualstrike",
+    "file": "cladvancewarsdualstrike.html",
+    "url": "games/cladvancewarsdualstrike.html"
+  },
+  {
+    "name": "aflac",
+    "file": "claflac.html",
+    "url": "games/claflac.html"
+  },
+  {
+    "name": "aftertheweek",
+    "file": "claftertheweek.html",
+    "url": "games/claftertheweek.html"
+  },
+  {
+    "name": "ageofwar2",
+    "file": "clageofwar2.html",
+    "url": "games/clageofwar2.html"
+  },
+  {
+    "name": "alienvspredator",
+    "file": "clalienvspredator.html",
+    "url": "games/clalienvspredator.html"
+  },
+  {
+    "name": "allbossesin1",
+    "file": "clallbossesin1.html",
+    "url": "games/clallbossesin1.html"
+  },
+  {
+    "name": "anemonesfall",
+    "file": "clanemonesfall.html",
+    "url": "games/clanemonesfall.html"
+  },
+  {
+    "name": "animalforestn64",
+    "file": "clanimalforestn64.html",
+    "url": "games/clanimalforestn64.html"
+  },
+  {
+    "name": "annsmb",
+    "file": "clannsmb.html",
+    "url": "games/clannsmb.html"
+  },
+  {
+    "name": "aquaparkio",
+    "file": "claquaparkio.html",
+    "url": "games/claquaparkio.html"
+  },
+  {
+    "name": "arceuslegend",
+    "file": "clarceuslegend.html",
+    "url": "games/clarceuslegend.html"
+  },
+  {
+    "name": "asdutydemands",
+    "file": "clasdutydemands.html",
+    "url": "games/clasdutydemands.html"
+  },
+  {
+    "name": "assessmentexamination",
+    "file": "classessmentexamination.html",
+    "url": "games/classessmentexamination.html"
+  },
+  {
+    "name": "asteroids",
+    "file": "clasteroids.html",
+    "url": "games/clasteroids.html"
+  },
+  {
+    "name": "Astros Dreamland",
+    "file": "clAstrosDreamland.html",
+    "url": "games/clAstrosDreamland.html"
+  },
+  {
+    "name": "axbattler",
+    "file": "claxbattler.html",
+    "url": "games/claxbattler.html"
+  },
+  {
+    "name": "axisfootballleague",
+    "file": "claxisfootballleague.html",
+    "url": "games/claxisfootballleague.html"
+  },
+  {
+    "name": "B3313",
+    "file": "clB3313.html",
+    "url": "games/clB3313.html"
+  },
+  {
+    "name": "b3313unabandoned A2",
+    "file": "clb3313unabandonedA2.html",
+    "url": "games/clb3313unabandonedA2.html"
+  },
+  {
+    "name": "b3313v102",
+    "file": "clb3313v102.html",
+    "url": "games/clb3313v102.html"
+  },
+  {
+    "name": "babykaizo",
+    "file": "clbabykaizo.html",
+    "url": "games/clbabykaizo.html"
+  },
+  {
+    "name": "backyardfootball",
+    "file": "clbackyardfootball.html",
+    "url": "games/clbackyardfootball.html"
+  },
+  {
+    "name": "badicecream2",
+    "file": "clbadicecream2.html",
+    "url": "games/clbadicecream2.html"
+  },
+  {
+    "name": "badicecream3",
+    "file": "clbadicecream3.html",
+    "url": "games/clbadicecream3.html"
+  },
+  {
+    "name": "badpiggieslatest",
+    "file": "clbadpiggieslatest.html",
+    "url": "games/clbadpiggieslatest.html"
+  },
+  {
+    "name": "baldicaseoh",
+    "file": "clbaldicaseoh.html",
+    "url": "games/clbaldicaseoh.html"
+  },
+  {
+    "name": "baldiepstein",
+    "file": "clbaldiepstein.html",
+    "url": "games/clbaldiepstein.html"
+  },
+  {
+    "name": "ballistic",
+    "file": "clballistic.html",
+    "url": "games/clballistic.html"
+  },
+  {
+    "name": "balloonfight",
+    "file": "clballoonfight.html",
+    "url": "games/clballoonfight.html"
+  },
+  {
+    "name": "banbuds",
+    "file": "clbanbuds.html",
+    "url": "games/clbanbuds.html"
+  },
+  {
+    "name": "banjotooie",
+    "file": "clbanjotooie.html",
+    "url": "games/clbanjotooie.html"
+  },
+  {
+    "name": "baseballnes",
+    "file": "clbaseballnes.html",
+    "url": "games/clbaseballnes.html"
+  },
+  {
+    "name": "basketballsuperstars",
+    "file": "clbasketballsuperstars.html",
+    "url": "games/clbasketballsuperstars.html"
+  },
+  {
+    "name": "beamrider",
+    "file": "clbeamrider.html",
+    "url": "games/clbeamrider.html"
+  },
+  {
+    "name": "bejeweledtwistds",
+    "file": "clbejeweledtwistds.html",
+    "url": "games/clbejeweledtwistds.html"
+  },
+  {
+    "name": "bejeweledtwistflash",
+    "file": "clbejeweledtwistflash.html",
+    "url": "games/clbejeweledtwistflash.html"
+  },
+  {
+    "name": "ben10alienforce",
+    "file": "clben10alienforce.html",
+    "url": "games/clben10alienforce.html"
+  },
+  {
+    "name": "ben10protector",
+    "file": "clben10protector.html",
+    "url": "games/clben10protector.html"
+  },
+  {
+    "name": "ben10racing",
+    "file": "clben10racing.html",
+    "url": "games/clben10racing.html"
+  },
+  {
+    "name": "bendrowned",
+    "file": "clbendrowned.html",
+    "url": "games/clbendrowned.html"
+  },
+  {
+    "name": "bergentruck201x",
+    "file": "clbergentruck201x.html",
+    "url": "games/clbergentruck201x.html"
+  },
+  {
+    "name": "BFDI Branches",
+    "file": "clBFDIBranches.html",
+    "url": "games/clBFDIBranches.html"
+  },
+  {
+    "name": "bigflappytowertinysquare",
+    "file": "clbigflappytowertinysquare.html",
+    "url": "games/clbigflappytowertinysquare.html"
+  },
+  {
+    "name": "bitburner",
+    "file": "clbitburner.html",
+    "url": "games/clbitburner.html"
+  },
+  {
+    "name": "blackknight",
+    "file": "clblackknight.html",
+    "url": "games/clblackknight.html"
+  },
+  {
+    "name": "blockblast",
+    "file": "clblockblast.html",
+    "url": "games/clblockblast.html"
+  },
+  {
+    "name": "blockpost",
+    "file": "clblockpost.html",
+    "url": "games/clblockpost.html"
+  },
+  {
+    "name": "blood",
+    "file": "clblood.html",
+    "url": "games/clblood.html"
+  },
+  {
+    "name": "bloons",
+    "file": "clbloons.html",
+    "url": "games/clbloons.html"
+  },
+  {
+    "name": "bloonspp4",
+    "file": "clbloonspp4.html",
+    "url": "games/clbloonspp4.html"
+  },
+  {
+    "name": "bloonspp5",
+    "file": "clbloonspp5.html",
+    "url": "games/clbloonspp5.html"
+  },
+  {
+    "name": "bloons TD1",
+    "file": "clbloonsTD1.html",
+    "url": "games/clbloonsTD1.html"
+  },
+  {
+    "name": "bloons TD3",
+    "file": "clbloonsTD3.html",
+    "url": "games/clbloonsTD3.html"
+  },
+  {
+    "name": "bloons TD6scratch",
+    "file": "clbloonsTD6scratch.html",
+    "url": "games/clbloonsTD6scratch.html"
+  },
+  {
+    "name": "BMX2",
+    "file": "clBMX2.html",
+    "url": "games/clBMX2.html"
+  },
+  {
+    "name": "bonkerssnes",
+    "file": "clbonkerssnes.html",
+    "url": "games/clbonkerssnes.html"
+  },
+  {
+    "name": "brawlsimulator3d",
+    "file": "clbrawlsimulator3d.html",
+    "url": "games/clbrawlsimulator3d.html"
+  },
+  {
+    "name": "Brawlstars",
+    "file": "clBrawlstars.html",
+    "url": "games/clBrawlstars.html"
+  },
+  {
+    "name": "breadskate",
+    "file": "clbreadskate.html",
+    "url": "games/clbreadskate.html"
+  },
+  {
+    "name": "bubsy",
+    "file": "clbubsy.html",
+    "url": "games/clbubsy.html"
+  },
+  {
+    "name": "buckbumble",
+    "file": "clbuckbumble.html",
+    "url": "games/clbuckbumble.html"
+  },
+  {
+    "name": "bunzobunny",
+    "file": "clbunzobunny.html",
+    "url": "games/clbunzobunny.html"
+  },
+  {
+    "name": "burgertime",
+    "file": "clburgertime.html",
+    "url": "games/clburgertime.html"
+  },
+  {
+    "name": "bushidoblade",
+    "file": "clbushidoblade.html",
+    "url": "games/clbushidoblade.html"
+  },
+  {
+    "name": "Buster Jam",
+    "file": "clBusterJam.html",
+    "url": "games/clBusterJam.html"
+  },
+  {
+    "name": "callofbattle",
+    "file": "clcallofbattle.html",
+    "url": "games/clcallofbattle.html"
+  },
+  {
+    "name": "camilla",
+    "file": "clcamilla.html",
+    "url": "games/clcamilla.html"
+  },
+  {
+    "name": "candybox1",
+    "file": "clcandybox1.html",
+    "url": "games/clcandybox1.html"
+  },
+  {
+    "name": "captchaware",
+    "file": "clcaptchaware.html",
+    "url": "games/clcaptchaware.html"
+  },
+  {
+    "name": "castaway",
+    "file": "clcastaway.html",
+    "url": "games/clcastaway.html"
+  },
+  {
+    "name": "castlebloodline",
+    "file": "clcastlebloodline.html",
+    "url": "games/clcastlebloodline.html"
+  },
+  {
+    "name": "castlevania3",
+    "file": "clcastlevania3.html",
+    "url": "games/clcastlevania3.html"
+  },
+  {
+    "name": "castlevaniaariaofsorrow",
+    "file": "clcastlevaniaariaofsorrow.html",
+    "url": "games/clcastlevaniaariaofsorrow.html"
+  },
+  {
+    "name": "castlevaniadawnofsorrow",
+    "file": "clcastlevaniadawnofsorrow.html",
+    "url": "games/clcastlevaniadawnofsorrow.html"
+  },
+  {
+    "name": "Celias Stupid ROM Hack",
+    "file": "clCeliasStupidROMHack.html",
+    "url": "games/clCeliasStupidROMHack.html"
+  },
+  {
+    "name": "Cell To Singularity",
+    "file": "clCellToSingularity.html",
+    "url": "games/clCellToSingularity.html"
+  },
+  {
+    "name": "centipedearcade",
+    "file": "clcentipedearcade.html",
+    "url": "games/clcentipedearcade.html"
+  },
+  {
+    "name": "championisland",
+    "file": "clchampionisland.html",
+    "url": "games/clchampionisland.html"
+  },
+  {
+    "name": "cheeseisthereason",
+    "file": "clcheeseisthereason.html",
+    "url": "games/clcheeseisthereason.html"
+  },
+  {
+    "name": "Chicken CS",
+    "file": "clChickenCS.html",
+    "url": "games/clChickenCS.html"
+  },
+  {
+    "name": "chipschallenge",
+    "file": "clchipschallenge.html",
+    "url": "games/clchipschallenge.html"
+  },
+  {
+    "name": "chronotrigger",
+    "file": "clchronotrigger.html",
+    "url": "games/clchronotrigger.html"
+  },
+  {
+    "name": "classof09",
+    "file": "clclassof09.html",
+    "url": "games/clclassof09.html"
+  },
+  {
+    "name": "clayuncraft",
+    "file": "clclayuncraft.html",
+    "url": "games/clclayuncraft.html"
+  },
+  {
+    "name": "clucluland",
+    "file": "clclucluland.html",
+    "url": "games/clclucluland.html"
+  },
+  {
+    "name": "codblackopp",
+    "file": "clcodblackopp.html",
+    "url": "games/clcodblackopp.html"
+  },
+  {
+    "name": "codeorgbutoffline",
+    "file": "clcodeorgbutoffline.html",
+    "url": "games/clcodeorgbutoffline.html"
+  },
+  {
+    "name": "codercraft",
+    "file": "clcodercraft.html",
+    "url": "games/clcodercraft.html"
+  },
+  {
+    "name": "codmodernwarfare",
+    "file": "clcodmodernwarfare.html",
+    "url": "games/clcodmodernwarfare.html"
+  },
+  {
+    "name": "coldpines",
+    "file": "clcoldpines.html",
+    "url": "games/clcoldpines.html"
+  },
+  {
+    "name": "commanderkeen4",
+    "file": "clcommanderkeen4.html",
+    "url": "games/clcommanderkeen4.html"
+  },
+  {
+    "name": "commanderkeen5",
+    "file": "clcommanderkeen5.html",
+    "url": "games/clcommanderkeen5.html"
+  },
+  {
+    "name": "confrontingurself",
+    "file": "clconfrontingurself.html",
+    "url": "games/clconfrontingurself.html"
+  },
+  {
+    "name": "confrontingyourself",
+    "file": "clconfrontingyourself.html",
+    "url": "games/clconfrontingyourself.html"
+  },
+  {
+    "name": "conkersbadfurday",
+    "file": "clconkersbadfurday.html",
+    "url": "games/clconkersbadfurday.html"
+  },
+  {
+    "name": "contra",
+    "file": "clcontra.html",
+    "url": "games/clcontra.html"
+  },
+  {
+    "name": "contraforce",
+    "file": "clcontraforce.html",
+    "url": "games/clcontraforce.html"
+  },
+  {
+    "name": "cookie clicker",
+    "file": "clcookie-clicker.html",
+    "url": "games/clcookie-clicker.html"
+  },
+  {
+    "name": "cookieclicker",
+    "file": "clcookieclicker.html",
+    "url": "games/clcookieclicker.html"
+  },
+  {
+    "name": "cookieclickermodmenu",
+    "file": "clcookieclickermodmenu.html",
+    "url": "games/clcookieclickermodmenu.html"
+  },
+  {
+    "name": "cookingmama",
+    "file": "clcookingmama.html",
+    "url": "games/clcookingmama.html"
+  },
+  {
+    "name": "coverorangeplayerspack3 (1)",
+    "file": "clcoverorangeplayerspack3(1).html",
+    "url": "games/clcoverorangeplayerspack3(1).html"
+  },
+  {
+    "name": "crash2",
+    "file": "clcrash2.html",
+    "url": "games/clcrash2.html"
+  },
+  {
+    "name": "crashbandicoot",
+    "file": "clcrashbandicoot.html",
+    "url": "games/clcrashbandicoot.html"
+  },
+  {
+    "name": "crazyfrogracer",
+    "file": "clcrazyfrogracer.html",
+    "url": "games/clcrazyfrogracer.html"
+  },
+  {
+    "name": "crazypenguincatapult",
+    "file": "clcrazypenguincatapult.html",
+    "url": "games/clcrazypenguincatapult.html"
+  },
+  {
+    "name": "crazyplanelanding",
+    "file": "clcrazyplanelanding.html",
+    "url": "games/clcrazyplanelanding.html"
+  },
+  {
+    "name": "crazytaxigba",
+    "file": "clcrazytaxigba.html",
+    "url": "games/clcrazytaxigba.html"
+  },
+  {
+    "name": "creepynightfunkin",
+    "file": "clcreepynightfunkin.html",
+    "url": "games/clcreepynightfunkin.html"
+  },
+  {
+    "name": "crimsonmadness",
+    "file": "clcrimsonmadness.html",
+    "url": "games/clcrimsonmadness.html"
+  },
+  {
+    "name": "Crystal Castles",
+    "file": "clCrystalCastles.html",
+    "url": "games/clCrystalCastles.html"
+  },
+  {
+    "name": "customersupport",
+    "file": "clcustomersupport.html",
+    "url": "games/clcustomersupport.html"
+  },
+  {
+    "name": "cuttheropeholiday",
+    "file": "clcuttheropeholiday.html",
+    "url": "games/clcuttheropeholiday.html"
+  },
+  {
+    "name": "cuttheropetimetravel",
+    "file": "clcuttheropetimetravel.html",
+    "url": "games/clcuttheropetimetravel.html"
+  },
+  {
+    "name": "cvooc",
+    "file": "clcvooc.html",
+    "url": "games/clcvooc.html"
+  },
+  {
+    "name": "dandysworldclicker",
+    "file": "cldandysworldclicker.html",
+    "url": "games/cldandysworldclicker.html"
+  },
+  {
+    "name": "datewithiraq",
+    "file": "cldatewithiraq.html",
+    "url": "games/cldatewithiraq.html"
+  },
+  {
+    "name": "dborigins2",
+    "file": "cldborigins2.html",
+    "url": "games/cldborigins2.html"
+  },
+  {
+    "name": "dbzsuperwarriorssonic",
+    "file": "cldbzsuperwarriorssonic.html",
+    "url": "games/cldbzsuperwarriorssonic.html"
+  },
+  {
+    "name": "dbzwarriors2",
+    "file": "cldbzwarriors2.html",
+    "url": "games/cldbzwarriors2.html"
+  },
+  {
+    "name": "deadseat",
+    "file": "cldeadseat.html",
+    "url": "games/cldeadseat.html"
+  },
+  {
+    "name": "deathrun",
+    "file": "cldeathrun.html",
+    "url": "games/cldeathrun.html"
+  },
+  {
+    "name": "deblob2",
+    "file": "cldeblob2.html",
+    "url": "games/cldeblob2.html"
+  },
+  {
+    "name": "decision3",
+    "file": "cldecision3.html",
+    "url": "games/cldecision3.html"
+  },
+  {
+    "name": "defenderarcade",
+    "file": "cldefenderarcade.html",
+    "url": "games/cldefenderarcade.html"
+  },
+  {
+    "name": "deltatraveler",
+    "file": "cldeltatraveler.html",
+    "url": "games/cldeltatraveler.html"
+  },
+  {
+    "name": "demonblade",
+    "file": "cldemonblade.html",
+    "url": "games/cldemonblade.html"
+  },
+  {
+    "name": "diddykong racing",
+    "file": "cldiddykong-racing.html",
+    "url": "games/cldiddykong-racing.html"
+  },
+  {
+    "name": "digdug",
+    "file": "cldigdug.html",
+    "url": "games/cldigdug.html"
+  },
+  {
+    "name": "digdug2",
+    "file": "cldigdug2.html",
+    "url": "games/cldigdug2.html"
+  },
+  {
+    "name": "digdug26",
+    "file": "cldigdug26.html",
+    "url": "games/cldigdug26.html"
+  },
+  {
+    "name": "dimensionalincident",
+    "file": "cldimensionalincident.html",
+    "url": "games/cldimensionalincident.html"
+  },
+  {
+    "name": "dinorunenterplanetd",
+    "file": "cldinorunenterplanetd.html",
+    "url": "games/cldinorunenterplanetd.html"
+  },
+  {
+    "name": "dinorunmarathonofdoom",
+    "file": "cldinorunmarathonofdoom.html",
+    "url": "games/cldinorunmarathonofdoom.html"
+  },
+  {
+    "name": "DKNES Collection (1)",
+    "file": "clDKNESCollection (1).html",
+    "url": "games/clDKNESCollection (1).html"
+  },
+  {
+    "name": "DKNES Collection (2)",
+    "file": "clDKNESCollection(2).html",
+    "url": "games/clDKNESCollection(2).html"
+  },
+  {
+    "name": "dodecadragons",
+    "file": "cldodecadragons.html",
+    "url": "games/cldodecadragons.html"
+  },
+  {
+    "name": "domeromantik",
+    "file": "cldomeromantik.html",
+    "url": "games/cldomeromantik.html"
+  },
+  {
+    "name": "donkeykong",
+    "file": "cldonkeykong.html",
+    "url": "games/cldonkeykong.html"
+  },
+  {
+    "name": "donkeykongcountry",
+    "file": "cldonkeykongcountry.html",
+    "url": "games/cldonkeykongcountry.html"
+  },
+  {
+    "name": "donkeykongcountry2",
+    "file": "cldonkeykongcountry2.html",
+    "url": "games/cldonkeykongcountry2.html"
+  },
+  {
+    "name": "donkeykongcountry3",
+    "file": "cldonkeykongcountry3.html",
+    "url": "games/cldonkeykongcountry3.html"
+  },
+  {
+    "name": "donkeykongnes",
+    "file": "cldonkeykongnes.html",
+    "url": "games/cldonkeykongnes.html"
+  },
+  {
+    "name": "doom",
+    "file": "cldoom.html",
+    "url": "games/cldoom.html"
+  },
+  {
+    "name": "doom2",
+    "file": "cldoom2.html",
+    "url": "games/cldoom2.html"
+  },
+  {
+    "name": "doompsalt",
+    "file": "cldoompsalt.html",
+    "url": "games/cldoompsalt.html"
+  },
+  {
+    "name": "doubledribble",
+    "file": "cldoubledribble.html",
+    "url": "games/cldoubledribble.html"
+  },
+  {
+    "name": "douchebagworkout2",
+    "file": "cldouchebagworkout2.html",
+    "url": "games/cldouchebagworkout2.html"
+  },
+  {
+    "name": "dragonballadvance",
+    "file": "cldragonballadvance.html",
+    "url": "games/cldragonballadvance.html"
+  },
+  {
+    "name": "Dragonxclient",
+    "file": "clDragonxclient.html",
+    "url": "games/clDragonxclient.html"
+  },
+  {
+    "name": "drawntolife2",
+    "file": "cldrawntolife2.html",
+    "url": "games/cldrawntolife2.html"
+  },
+  {
+    "name": "dreamemulator",
+    "file": "cldreamemulator.html",
+    "url": "games/cldreamemulator.html"
+  },
+  {
+    "name": "driftsimulator",
+    "file": "cldriftsimulator.html",
+    "url": "games/cldriftsimulator.html"
+  },
+  {
+    "name": "drivemady",
+    "file": "cldrivemady.html",
+    "url": "games/cldrivemady.html"
+  },
+  {
+    "name": "duckhunt",
+    "file": "clduckhunt.html",
+    "url": "games/clduckhunt.html"
+  },
+  {
+    "name": "dumbwaystodie",
+    "file": "cldumbwaystodie.html",
+    "url": "games/cldumbwaystodie.html"
+  },
+  {
+    "name": "dunebuggy",
+    "file": "cldunebuggy.html",
+    "url": "games/cldunebuggy.html"
+  },
+  {
+    "name": "dungeonsanddegenerategambler",
+    "file": "cldungeonsanddegenerategambler.html",
+    "url": "games/cldungeonsanddegenerategambler.html"
+  },
+  {
+    "name": "Eaglercraft Alpha 126 Offline",
+    "file": "clEaglercraft-Alpha-126-Offline.html",
+    "url": "games/clEaglercraft-Alpha-126-Offline.html"
+  },
+  {
+    "name": "Eaglercraft Beta 1.3 Offline",
+    "file": "clEaglercraft-Beta-1.3-Offline.html",
+    "url": "games/clEaglercraft-Beta-1.3-Offline.html"
+  },
+  {
+    "name": "Eaglercraft L 19 v0 7 0 Offline Signed (1)",
+    "file": "clEaglercraftL_19_v0_7_0_Offline_Signed(1).html",
+    "url": "games/clEaglercraftL_19_v0_7_0_Offline_Signed(1).html"
+  },
+  {
+    "name": "Eaglercraft L 19 v0 7 0 Offline Signed",
+    "file": "clEaglercraftL_19_v0_7_0_Offline_Signed.html",
+    "url": "games/clEaglercraftL_19_v0_7_0_Offline_Signed.html"
+  },
+  {
+    "name": "eaglercraftnebula",
+    "file": "cleaglercraftnebula.html",
+    "url": "games/cleaglercraftnebula.html"
+  },
+  {
+    "name": "eaglercraftshadow",
+    "file": "cleaglercraftshadow.html",
+    "url": "games/cleaglercraftshadow.html"
+  },
+  {
+    "name": "earthbound3",
+    "file": "clearthbound3.html",
+    "url": "games/clearthbound3.html"
+  },
+  {
+    "name": "earthwormgg",
+    "file": "clearthwormgg.html",
+    "url": "games/clearthwormgg.html"
+  },
+  {
+    "name": "earthwormjim (1)",
+    "file": "clearthwormjim (1).html",
+    "url": "games/clearthwormjim (1).html"
+  },
+  {
+    "name": "earthwormjim2",
+    "file": "clearthwormjim2.html",
+    "url": "games/clearthwormjim2.html"
+  },
+  {
+    "name": "electricman2",
+    "file": "clelectricman2.html",
+    "url": "games/clelectricman2.html"
+  },
+  {
+    "name": "elevatoraction",
+    "file": "clelevatoraction.html",
+    "url": "games/clelevatoraction.html"
+  },
+  {
+    "name": "emujs",
+    "file": "clemujs.html",
+    "url": "games/clemujs.html"
+  },
+  {
+    "name": "endacopia",
+    "file": "clendacopia.html",
+    "url": "games/clendacopia.html"
+  },
+  {
+    "name": "escalatingduel",
+    "file": "clescalatingduel.html",
+    "url": "games/clescalatingduel.html"
+  },
+  {
+    "name": "escapeschoolduel",
+    "file": "clescapeschoolduel.html",
+    "url": "games/clescapeschoolduel.html"
+  },
+  {
+    "name": "etrianoddyssey",
+    "file": "cletrianoddyssey.html",
+    "url": "games/cletrianoddyssey.html"
+  },
+  {
+    "name": "eugeneslife",
+    "file": "cleugeneslife.html",
+    "url": "games/cleugeneslife.html"
+  },
+  {
+    "name": "eurovisionsim",
+    "file": "cleurovisionsim.html",
+    "url": "games/cleurovisionsim.html"
+  },
+  {
+    "name": "excitebike",
+    "file": "clexcitebike.html",
+    "url": "games/clexcitebike.html"
+  },
+  {
+    "name": "exitpath",
+    "file": "clexitpath.html",
+    "url": "games/clexitpath.html"
+  },
+  {
+    "name": "exoobservation",
+    "file": "clexoobservation.html",
+    "url": "games/clexoobservation.html"
+  },
+  {
+    "name": "fallguys",
+    "file": "clfallguys.html",
+    "url": "games/clfallguys.html"
+  },
+  {
+    "name": "famidash128",
+    "file": "clfamidash128.html",
+    "url": "games/clfamidash128.html"
+  },
+  {
+    "name": "famidash B Sides1.2.8",
+    "file": "clfamidashBSides1.2.8.html",
+    "url": "games/clfamidashBSides1.2.8.html"
+  },
+  {
+    "name": "famidash C Sides128",
+    "file": "clfamidashCSides128.html",
+    "url": "games/clfamidashCSides128.html"
+  },
+  {
+    "name": "famidash D Sides1.2.8",
+    "file": "clfamidashDSides1.2.8.html",
+    "url": "games/clfamidashDSides1.2.8.html"
+  },
+  {
+    "name": "famidash E Sides1.2.8",
+    "file": "clfamidashESides1.2.8.html",
+    "url": "games/clfamidashESides1.2.8.html"
+  },
+  {
+    "name": "fantasyzone",
+    "file": "clfantasyzone.html",
+    "url": "games/clfantasyzone.html"
+  },
+  {
+    "name": "fearassessment",
+    "file": "clfearassessment.html",
+    "url": "games/clfearassessment.html"
+  },
+  {
+    "name": "fearstofathomhomealone",
+    "file": "clfearstofathomhomealone.html",
+    "url": "games/clfearstofathomhomealone.html"
+  },
+  {
+    "name": "feedthevoid",
+    "file": "clfeedthevoid.html",
+    "url": "games/clfeedthevoid.html"
+  },
+  {
+    "name": "FIFA11",
+    "file": "clFIFA11.html",
+    "url": "games/clFIFA11.html"
+  },
+  {
+    "name": "FIFA2000 (1)",
+    "file": "clFIFA2000(1).html",
+    "url": "games/clFIFA2000(1).html"
+  },
+  {
+    "name": "FIFA99",
+    "file": "clFIFA99.html",
+    "url": "games/clFIFA99.html"
+  },
+  {
+    "name": "FIF Aroadtoworldcup98",
+    "file": "clFIFAroadtoworldcup98.html",
+    "url": "games/clFIFAroadtoworldcup98.html"
+  },
+  {
+    "name": "FIF Asoccer95",
+    "file": "clFIFAsoccer95.html",
+    "url": "games/clFIFAsoccer95.html"
+  },
+  {
+    "name": "FIF Asoccer97",
+    "file": "clFIFAsoccer97.html",
+    "url": "games/clFIFAsoccer97.html"
+  },
+  {
+    "name": "finalfantasy2nes",
+    "file": "clfinalfantasy2nes.html",
+    "url": "games/clfinalfantasy2nes.html"
+  },
+  {
+    "name": "finalfantasy3nes",
+    "file": "clfinalfantasy3nes.html",
+    "url": "games/clfinalfantasy3nes.html"
+  },
+  {
+    "name": "finalfantasy II",
+    "file": "clfinalfantasyII.html",
+    "url": "games/clfinalfantasyII.html"
+  },
+  {
+    "name": "finalfantasylegend2",
+    "file": "clfinalfantasylegend2.html",
+    "url": "games/clfinalfantasylegend2.html"
+  },
+  {
+    "name": "finalfantasytactics",
+    "file": "clfinalfantasytactics.html",
+    "url": "games/clfinalfantasytactics.html"
+  },
+  {
+    "name": "finalfantasy VI",
+    "file": "clfinalfantasyVI.html",
+    "url": "games/clfinalfantasyVI.html"
+  },
+  {
+    "name": "finalfantasy VI Id2",
+    "file": "clfinalfantasyVIId2.html",
+    "url": "games/clfinalfantasyVIId2.html"
+  },
+  {
+    "name": "finalfantasy VI Id3",
+    "file": "clfinalfantasyVIId3.html",
+    "url": "games/clfinalfantasyVIId3.html"
+  },
+  {
+    "name": "finalfantasy VI Itheothertetrr",
+    "file": "clfinalfantasyVIItheothertetrr.html",
+    "url": "games/clfinalfantasyVIItheothertetrr.html"
+  },
+  {
+    "name": "findthealien",
+    "file": "clfindthealien.html",
+    "url": "games/clfindthealien.html"
+  },
+  {
+    "name": "fivenightsatfrickbears3",
+    "file": "clfivenightsatfrickbears3.html",
+    "url": "games/clfivenightsatfrickbears3.html"
+  },
+  {
+    "name": "FNAF",
+    "file": "clFNAF.html",
+    "url": "games/clFNAF.html"
+  },
+  {
+    "name": "FNAF3",
+    "file": "clFNAF3.html",
+    "url": "games/clFNAF3.html"
+  },
+  {
+    "name": "fnafps",
+    "file": "clfnafps.html",
+    "url": "games/clfnafps.html"
+  },
+  {
+    "name": "fnafshooter",
+    "file": "clfnafshooter.html",
+    "url": "games/clfnafshooter.html"
+  },
+  {
+    "name": "fnafworldd",
+    "file": "clfnafworldd.html",
+    "url": "games/clfnafworldd.html"
+  },
+  {
+    "name": "fnaw",
+    "file": "clfnaw.html",
+    "url": "games/clfnaw.html"
+  },
+  {
+    "name": "fnfasdf",
+    "file": "clfnfasdf.html",
+    "url": "games/clfnfasdf.html"
+  },
+  {
+    "name": "fnfbelowdepths",
+    "file": "clfnfbelowdepths.html",
+    "url": "games/clfnfbelowdepths.html"
+  },
+  {
+    "name": "fnfbinarybreakdown",
+    "file": "clfnfbinarybreakdown.html",
+    "url": "games/clfnfbinarybreakdown.html"
+  },
+  {
+    "name": "fnfcitytales",
+    "file": "clfnfcitytales.html",
+    "url": "games/clfnfcitytales.html"
+  },
+  {
+    "name": "fnfclassified",
+    "file": "clfnfclassified.html",
+    "url": "games/clfnfclassified.html"
+  },
+  {
+    "name": "fnfdusttale",
+    "file": "clfnfdusttale.html",
+    "url": "games/clfnfdusttale.html"
+  },
+  {
+    "name": "fnfflippedout",
+    "file": "clfnfflippedout.html",
+    "url": "games/clfnfflippedout.html"
+  },
+  {
+    "name": "fnffnaf2",
+    "file": "clfnffnaf2.html",
+    "url": "games/clfnffnaf2.html"
+  },
+  {
+    "name": "fnfgfmode",
+    "file": "clfnfgfmode.html",
+    "url": "games/clfnfgfmode.html"
+  },
+  {
+    "name": "fnfimposter3",
+    "file": "clfnfimposter3.html",
+    "url": "games/clfnfimposter3.html"
+  },
+  {
+    "name": "fnfjapcreepypasta",
+    "file": "clfnfjapcreepypasta.html",
+    "url": "games/clfnfjapcreepypasta.html"
+  },
+  {
+    "name": "fnfplutoshi",
+    "file": "clfnfplutoshi.html",
+    "url": "games/clfnfplutoshi.html"
+  },
+  {
+    "name": "fnfporifera",
+    "file": "clfnfporifera.html",
+    "url": "games/clfnfporifera.html"
+  },
+  {
+    "name": "fnfremnants",
+    "file": "clfnfremnants.html",
+    "url": "games/clfnfremnants.html"
+  },
+  {
+    "name": "fnfrottensmoothie",
+    "file": "clfnfrottensmoothie.html",
+    "url": "games/clfnfrottensmoothie.html"
+  },
+  {
+    "name": "fnfstridentcrisis",
+    "file": "clfnfstridentcrisis.html",
+    "url": "games/clfnfstridentcrisis.html"
+  },
+  {
+    "name": "fnfvstabi",
+    "file": "clfnfvstabi.html",
+    "url": "games/clfnfvstabi.html"
+  },
+  {
+    "name": "fnfwaltenfiles",
+    "file": "clfnfwaltenfiles.html",
+    "url": "games/clfnfwaltenfiles.html"
+  },
+  {
+    "name": "fortzone",
+    "file": "clfortzone.html",
+    "url": "games/clfortzone.html"
+  },
+  {
+    "name": "fruitninja",
+    "file": "clfruitninja.html",
+    "url": "games/clfruitninja.html"
+  },
+  {
+    "name": "fused240",
+    "file": "clfused240.html",
+    "url": "games/clfused240.html"
+  },
+  {
+    "name": "fzero",
+    "file": "clfzero.html",
+    "url": "games/clfzero.html"
+  },
+  {
+    "name": "gachaverse",
+    "file": "clgachaverse.html",
+    "url": "games/clgachaverse.html"
+  },
+  {
+    "name": "galaga",
+    "file": "clgalaga.html",
+    "url": "games/clgalaga.html"
+  },
+  {
+    "name": "genericfightermaybe",
+    "file": "clgenericfightermaybe.html",
+    "url": "games/clgenericfightermaybe.html"
+  },
+  {
+    "name": "Geometry Dash Wave",
+    "file": "clGeometryDashWave.html",
+    "url": "games/clGeometryDashWave.html"
+  },
+  {
+    "name": "gettingoverit",
+    "file": "clgettingoverit.html",
+    "url": "games/clgettingoverit.html"
+  },
+  {
+    "name": "ggshinobi2",
+    "file": "clggshinobi2.html",
+    "url": "games/clggshinobi2.html"
+  },
+  {
+    "name": "glover",
+    "file": "clglover.html",
+    "url": "games/clglover.html"
+  },
+  {
+    "name": "gobble",
+    "file": "clgobble.html",
+    "url": "games/clgobble.html"
+  },
+  {
+    "name": "goldenaxe",
+    "file": "clgoldenaxe.html",
+    "url": "games/clgoldenaxe.html"
+  },
+  {
+    "name": "goldenaxe2",
+    "file": "clgoldenaxe2.html",
+    "url": "games/clgoldenaxe2.html"
+  },
+  {
+    "name": "goldeneye007",
+    "file": "clgoldeneye007.html",
+    "url": "games/clgoldeneye007.html"
+  },
+  {
+    "name": "Golden Sun The Lost Age",
+    "file": "clGoldenSunTheLostAge.html",
+    "url": "games/clGoldenSunTheLostAge.html"
+  },
+  {
+    "name": "goodboygalaxy",
+    "file": "clgoodboygalaxy.html",
+    "url": "games/clgoodboygalaxy.html"
+  },
+  {
+    "name": "googlebaseball",
+    "file": "clgooglebaseball.html",
+    "url": "games/clgooglebaseball.html"
+  },
+  {
+    "name": "grandshiftauto",
+    "file": "clgrandshiftauto.html",
+    "url": "games/clgrandshiftauto.html"
+  },
+  {
+    "name": "granny2",
+    "file": "clgranny2.html",
+    "url": "games/clgranny2.html"
+  },
+  {
+    "name": "granny3",
+    "file": "clgranny3.html",
+    "url": "games/clgranny3.html"
+  },
+  {
+    "name": "grannynightmare",
+    "file": "clgrannynightmare.html",
+    "url": "games/clgrannynightmare.html"
+  },
+  {
+    "name": "granturismo2",
+    "file": "clgranturismo2.html",
+    "url": "games/clgranturismo2.html"
+  },
+  {
+    "name": "growmi",
+    "file": "clgrowmi.html",
+    "url": "games/clgrowmi.html"
+  },
+  {
+    "name": "gta",
+    "file": "clgta.html",
+    "url": "games/clgta.html"
+  },
+  {
+    "name": "gta22",
+    "file": "clgta22.html",
+    "url": "games/clgta22.html"
+  },
+  {
+    "name": "gta2alt",
+    "file": "clgta2alt.html",
+    "url": "games/clgta2alt.html"
+  },
+  {
+    "name": "gta3",
+    "file": "clgta3.html",
+    "url": "games/clgta3.html"
+  },
+  {
+    "name": "gtamods",
+    "file": "clgtamods.html",
+    "url": "games/clgtamods.html"
+  },
+  {
+    "name": "gunsmoke",
+    "file": "clgunsmoke.html",
+    "url": "games/clgunsmoke.html"
+  },
+  {
+    "name": "gunstarheroes",
+    "file": "clgunstarheroes.html",
+    "url": "games/clgunstarheroes.html"
+  },
+  {
+    "name": "gyromite",
+    "file": "clgyromite.html",
+    "url": "games/clgyromite.html"
+  },
+  {
+    "name": "hajimeippo",
+    "file": "clhajimeippo.html",
+    "url": "games/clhajimeippo.html"
+  },
+  {
+    "name": "halloween2600",
+    "file": "clhalloween2600.html",
+    "url": "games/clhalloween2600.html"
+  },
+  {
+    "name": "hanger",
+    "file": "clhanger.html",
+    "url": "games/clhanger.html"
+  },
+  {
+    "name": "hangonsms",
+    "file": "clhangonsms.html",
+    "url": "games/clhangonsms.html"
+  },
+  {
+    "name": "harvestmoon2",
+    "file": "clharvestmoon2.html",
+    "url": "games/clharvestmoon2.html"
+  },
+  {
+    "name": "harvestmoon64",
+    "file": "clharvestmoon64.html",
+    "url": "games/clharvestmoon64.html"
+  },
+  {
+    "name": "hauntedschool",
+    "file": "clhauntedschool.html",
+    "url": "games/clhauntedschool.html"
+  },
+  {
+    "name": "Helios Offline (1)",
+    "file": "clHelios-Offline (1).html",
+    "url": "games/clHelios-Offline (1).html"
+  },
+  {
+    "name": "heretic",
+    "file": "clheretic.html",
+    "url": "games/clheretic.html"
+  },
+  {
+    "name": "herobrinereborn",
+    "file": "clherobrinereborn.html",
+    "url": "games/clherobrinereborn.html"
+  },
+  {
+    "name": "High Speed",
+    "file": "clHighSpeed.html",
+    "url": "games/clHighSpeed.html"
+  },
+  {
+    "name": "hl2doom",
+    "file": "clhl2doom.html",
+    "url": "games/clhl2doom.html"
+  },
+  {
+    "name": "hooked",
+    "file": "clhooked.html",
+    "url": "games/clhooked.html"
+  },
+  {
+    "name": "horntale",
+    "file": "clhorntale.html",
+    "url": "games/clhorntale.html"
+  },
+  {
+    "name": "hotdogbush",
+    "file": "clhotdogbush.html",
+    "url": "games/clhotdogbush.html"
+  },
+  {
+    "name": "huggywuggypixel",
+    "file": "clhuggywuggypixel.html",
+    "url": "games/clhuggywuggypixel.html"
+  },
+  {
+    "name": "hungrylamu2",
+    "file": "clhungrylamu2.html",
+    "url": "games/clhungrylamu2.html"
+  },
+  {
+    "name": "hungrypumpkin",
+    "file": "clhungrypumpkin.html",
+    "url": "games/clhungrypumpkin.html"
+  },
+  {
+    "name": "icedodo",
+    "file": "clicedodo.html",
+    "url": "games/clicedodo.html"
+  },
+  {
+    "name": "icefishing",
+    "file": "clicefishing.html",
+    "url": "games/clicefishing.html"
+  },
+  {
+    "name": "impossiblequiz",
+    "file": "climpossiblequiz.html",
+    "url": "games/climpossiblequiz.html"
+  },
+  {
+    "name": "jazzjackrabbit",
+    "file": "cljazzjackrabbit.html",
+    "url": "games/cljazzjackrabbit.html"
+  },
+  {
+    "name": "jazzjackrabbit2",
+    "file": "cljazzjackrabbit2.html",
+    "url": "games/cljazzjackrabbit2.html"
+  },
+  {
+    "name": "jellydrift",
+    "file": "cljellydrift.html",
+    "url": "games/cljellydrift.html"
+  },
+  {
+    "name": "jetforcegemini",
+    "file": "cljetforcegemini.html",
+    "url": "games/cljetforcegemini.html"
+  },
+  {
+    "name": "jetpackjoyride",
+    "file": "cljetpackjoyride.html",
+    "url": "games/cljetpackjoyride.html"
+  },
+  {
+    "name": "jojobaps1",
+    "file": "cljojobaps1.html",
+    "url": "games/cljojobaps1.html"
+  },
+  {
+    "name": "jumbomario",
+    "file": "cljumbomario.html",
+    "url": "games/cljumbomario.html"
+  },
+  {
+    "name": "jungledeerhunting",
+    "file": "cljungledeerhunting.html",
+    "url": "games/cljungledeerhunting.html"
+  },
+  {
+    "name": "justaplatformer",
+    "file": "cljustaplatformer.html",
+    "url": "games/cljustaplatformer.html"
+  },
+  {
+    "name": "justaplatformer E",
+    "file": "cljustaplatformerE.html",
+    "url": "games/cljustaplatformerE.html"
+  },
+  {
+    "name": "justaplatformer E2",
+    "file": "cljustaplatformerE2.html",
+    "url": "games/cljustaplatformerE2.html"
+  },
+  {
+    "name": "kanyezone",
+    "file": "clkanyezone.html",
+    "url": "games/clkanyezone.html"
+  },
+  {
+    "name": "karlson",
+    "file": "clkarlson.html",
+    "url": "games/clkarlson.html"
+  },
+  {
+    "name": "karlson2d",
+    "file": "clkarlson2d.html",
+    "url": "games/clkarlson2d.html"
+  },
+  {
+    "name": "Ken Griffey Jr Presents Major League Baseball",
+    "file": "clKenGriffeyJrPresentsMajorLeagueBaseball.html",
+    "url": "games/clKenGriffeyJrPresentsMajorLeagueBaseball.html"
+  },
+  {
+    "name": "keroseneclient",
+    "file": "clkeroseneclient.html",
+    "url": "games/clkeroseneclient.html"
+  },
+  {
+    "name": "killerinstinct",
+    "file": "clkillerinstinct.html",
+    "url": "games/clkillerinstinct.html"
+  },
+  {
+    "name": "kingdomheartsdays",
+    "file": "clkingdomheartsdays.html",
+    "url": "games/clkingdomheartsdays.html"
+  },
+  {
+    "name": "kingdomheartsrecoded",
+    "file": "clkingdomheartsrecoded.html",
+    "url": "games/clkingdomheartsrecoded.html"
+  },
+  {
+    "name": "kirby64",
+    "file": "clkirby64.html",
+    "url": "games/clkirby64.html"
+  },
+  {
+    "name": "kirby64crystalshards",
+    "file": "clkirby64crystalshards.html",
+    "url": "games/clkirby64crystalshards.html"
+  },
+  {
+    "name": "kirbyandtheamzingmirror",
+    "file": "clkirbyandtheamzingmirror.html",
+    "url": "games/clkirbyandtheamzingmirror.html"
+  },
+  {
+    "name": "kirbycanvascurse",
+    "file": "clkirbycanvascurse.html",
+    "url": "games/clkirbycanvascurse.html"
+  },
+  {
+    "name": "kirbysadventure",
+    "file": "clkirbysadventure.html",
+    "url": "games/clkirbysadventure.html"
+  },
+  {
+    "name": "kirbysqueaksquad",
+    "file": "clkirbysqueaksquad.html",
+    "url": "games/clkirbysqueaksquad.html"
+  },
+  {
+    "name": "kirbysuperstar",
+    "file": "clkirbysuperstar.html",
+    "url": "games/clkirbysuperstar.html"
+  },
+  {
+    "name": "knuckleschaotix",
+    "file": "clknuckleschaotix.html",
+    "url": "games/clknuckleschaotix.html"
+  },
+  {
+    "name": "laceysflashgames",
+    "file": "cllaceysflashgames.html",
+    "url": "games/cllaceysflashgames.html"
+  },
+  {
+    "name": "leapandavoid2",
+    "file": "clleapandavoid2.html",
+    "url": "games/clleapandavoid2.html"
+  },
+  {
+    "name": "Learn To Fly3 Debug",
+    "file": "clLearnToFly3Debug.html",
+    "url": "games/clLearnToFly3Debug.html"
+  },
+  {
+    "name": "learntoflyidle",
+    "file": "cllearntoflyidle.html",
+    "url": "games/cllearntoflyidle.html"
+  },
+  {
+    "name": "legobatman",
+    "file": "cllegobatman.html",
+    "url": "games/cllegobatman.html"
+  },
+  {
+    "name": "legobatman2superheroes",
+    "file": "cllegobatman2superheroes.html",
+    "url": "games/cllegobatman2superheroes.html"
+  },
+  {
+    "name": "legoindianajones",
+    "file": "cllegoindianajones.html",
+    "url": "games/cllegoindianajones.html"
+  },
+  {
+    "name": "legoindianajones2",
+    "file": "cllegoindianajones2.html",
+    "url": "games/cllegoindianajones2.html"
+  },
+  {
+    "name": "legomarvelsuperheroes",
+    "file": "cllegomarvelsuperheroes.html",
+    "url": "games/cllegomarvelsuperheroes.html"
+  },
+  {
+    "name": "legoninjago",
+    "file": "cllegoninjago.html",
+    "url": "games/cllegoninjago.html"
+  },
+  {
+    "name": "lemmings",
+    "file": "cllemmings.html",
+    "url": "games/cllemmings.html"
+  },
+  {
+    "name": "letsgopikachu",
+    "file": "clletsgopikachu.html",
+    "url": "games/clletsgopikachu.html"
+  },
+  {
+    "name": "littlealchemy2",
+    "file": "cllittlealchemy2.html",
+    "url": "games/cllittlealchemy2.html"
+  },
+  {
+    "name": "lozlinkawakening",
+    "file": "cllozlinkawakening.html",
+    "url": "games/cllozlinkawakening.html"
+  },
+  {
+    "name": "lozminishcap",
+    "file": "cllozminishcap.html",
+    "url": "games/cllozminishcap.html"
+  },
+  {
+    "name": "lozoracleofseasons",
+    "file": "cllozoracleofseasons.html",
+    "url": "games/cllozoracleofseasons.html"
+  },
+  {
+    "name": "lozphantomhourglass",
+    "file": "cllozphantomhourglass.html",
+    "url": "games/cllozphantomhourglass.html"
+  },
+  {
+    "name": "lozspirittracks",
+    "file": "cllozspirittracks.html",
+    "url": "games/cllozspirittracks.html"
+  },
+  {
+    "name": "lumberobby",
+    "file": "cllumberobby.html",
+    "url": "games/cllumberobby.html"
+  },
+  {
+    "name": "machrider",
+    "file": "clmachrider.html",
+    "url": "games/clmachrider.html"
+  },
+  {
+    "name": "madden93",
+    "file": "clmadden93.html",
+    "url": "games/clmadden93.html"
+  },
+  {
+    "name": "madden94",
+    "file": "clmadden94.html",
+    "url": "games/clmadden94.html"
+  },
+  {
+    "name": "maddenfootball64",
+    "file": "clmaddenfootball64.html",
+    "url": "games/clmaddenfootball64.html"
+  },
+  {
+    "name": "maddennfl",
+    "file": "clmaddennfl.html",
+    "url": "games/clmaddennfl.html"
+  },
+  {
+    "name": "maddennfl2002",
+    "file": "clmaddennfl2002.html",
+    "url": "games/clmaddennfl2002.html"
+  },
+  {
+    "name": "madnesss2010",
+    "file": "clmadnesss2010.html",
+    "url": "games/clmadnesss2010.html"
+  },
+  {
+    "name": "magetoweridle",
+    "file": "clmagetoweridle.html",
+    "url": "games/clmagetoweridle.html"
+  },
+  {
+    "name": "majorasmask",
+    "file": "clmajorasmask.html",
+    "url": "games/clmajorasmask.html"
+  },
+  {
+    "name": "Mario Party Advance",
+    "file": "clMario Party Advance.html",
+    "url": "games/clMario Party Advance.html"
+  },
+  {
+    "name": "mariobrosnes",
+    "file": "clmariobrosnes.html",
+    "url": "games/clmariobrosnes.html"
+  },
+  {
+    "name": "mariobuilder64 (1)",
+    "file": "clmariobuilder64 (1).html",
+    "url": "games/clmariobuilder64 (1).html"
+  },
+  {
+    "name": "mariobuilder64 (2)",
+    "file": "clmariobuilder64(2).html",
+    "url": "games/clmariobuilder64(2).html"
+  },
+  {
+    "name": "mariobuilder64",
+    "file": "clmariobuilder64.html",
+    "url": "games/clmariobuilder64.html"
+  },
+  {
+    "name": "Mariois Missing Done Right",
+    "file": "clMarioisMissingDoneRight.html",
+    "url": "games/clMarioisMissingDoneRight.html"
+  },
+  {
+    "name": "mariokartds",
+    "file": "clmariokartds.html",
+    "url": "games/clmariokartds.html"
+  },
+  {
+    "name": "mariokartsupercircuit",
+    "file": "clmariokartsupercircuit.html",
+    "url": "games/clmariokartsupercircuit.html"
+  },
+  {
+    "name": "mariomakersnes",
+    "file": "clmariomakersnes.html",
+    "url": "games/clmariomakersnes.html"
+  },
+  {
+    "name": "marioparty",
+    "file": "clmarioparty.html",
+    "url": "games/clmarioparty.html"
+  },
+  {
+    "name": "marioparty2",
+    "file": "clmarioparty2.html",
+    "url": "games/clmarioparty2.html"
+  },
+  {
+    "name": "marioparty3",
+    "file": "clmarioparty3.html",
+    "url": "games/clmarioparty3.html"
+  },
+  {
+    "name": "mariopartyds",
+    "file": "clmariopartyds.html",
+    "url": "games/clmariopartyds.html"
+  },
+  {
+    "name": "mariostennis",
+    "file": "clmariostennis.html",
+    "url": "games/clmariostennis.html"
+  },
+  {
+    "name": "mariotennisgb",
+    "file": "clmariotennisgb.html",
+    "url": "games/clmariotennisgb.html"
+  },
+  {
+    "name": "mauimallard",
+    "file": "clmauimallard.html",
+    "url": "games/clmauimallard.html"
+  },
+  {
+    "name": "maxpayne",
+    "file": "clmaxpayne.html",
+    "url": "games/clmaxpayne.html"
+  },
+  {
+    "name": "mcraerally",
+    "file": "clmcraerally.html",
+    "url": "games/clmcraerally.html"
+  },
+  {
+    "name": "meatboy",
+    "file": "clmeatboy.html",
+    "url": "games/clmeatboy.html"
+  },
+  {
+    "name": "medalofhonor (1)",
+    "file": "clmedalofhonor (1).html",
+    "url": "games/clmedalofhonor (1).html"
+  },
+  {
+    "name": "medalofhonor (1) (2)",
+    "file": "clmedalofhonor(1).html",
+    "url": "games/clmedalofhonor(1).html"
+  },
+  {
+    "name": "medievil",
+    "file": "clmedievil.html",
+    "url": "games/clmedievil.html"
+  },
+  {
+    "name": "megaclient",
+    "file": "clmegaclient.html",
+    "url": "games/clmegaclient.html"
+  },
+  {
+    "name": "megaman",
+    "file": "clmegaman.html",
+    "url": "games/clmegaman.html"
+  },
+  {
+    "name": "megaman2",
+    "file": "clmegaman2.html",
+    "url": "games/clmegaman2.html"
+  },
+  {
+    "name": "megaman5gb",
+    "file": "clmegaman5gb.html",
+    "url": "games/clmegaman5gb.html"
+  },
+  {
+    "name": "megaman6",
+    "file": "clmegaman6.html",
+    "url": "games/clmegaman6.html"
+  },
+  {
+    "name": "megamanbattlechipchallenge",
+    "file": "clmegamanbattlechipchallenge.html",
+    "url": "games/clmegamanbattlechipchallenge.html"
+  },
+  {
+    "name": "megamanbn6cf",
+    "file": "clmegamanbn6cf.html",
+    "url": "games/clmegamanbn6cf.html"
+  },
+  {
+    "name": "megamanbn6cg",
+    "file": "clmegamanbn6cg.html",
+    "url": "games/clmegamanbn6cg.html"
+  },
+  {
+    "name": "megamanlegends",
+    "file": "clmegamanlegends.html",
+    "url": "games/clmegamanlegends.html"
+  },
+  {
+    "name": "megamanx3",
+    "file": "clmegamanx3.html",
+    "url": "games/clmegamanx3.html"
+  },
+  {
+    "name": "megamanx4",
+    "file": "clmegamanx4.html",
+    "url": "games/clmegamanx4.html"
+  },
+  {
+    "name": "megamanx5",
+    "file": "clmegamanx5.html",
+    "url": "games/clmegamanx5.html"
+  },
+  {
+    "name": "megamanx6",
+    "file": "clmegamanx6.html",
+    "url": "games/clmegamanx6.html"
+  },
+  {
+    "name": "megamanzx",
+    "file": "clmegamanzx.html",
+    "url": "games/clmegamanzx.html"
+  },
+  {
+    "name": "melee",
+    "file": "clmelee.html",
+    "url": "games/clmelee.html"
+  },
+  {
+    "name": "metalgear",
+    "file": "clmetalgear.html",
+    "url": "games/clmetalgear.html"
+  },
+  {
+    "name": "metroidfusion",
+    "file": "clmetroidfusion.html",
+    "url": "games/clmetroidfusion.html"
+  },
+  {
+    "name": "metroidprimehunters",
+    "file": "clmetroidprimehunters.html",
+    "url": "games/clmetroidprimehunters.html"
+  },
+  {
+    "name": "metroidzeromission",
+    "file": "clmetroidzeromission.html",
+    "url": "games/clmetroidzeromission.html"
+  },
+  {
+    "name": "mickeymaniasnes",
+    "file": "clmickeymaniasnes.html",
+    "url": "games/clmickeymaniasnes.html"
+  },
+  {
+    "name": "midwaysgreatesthitsn64",
+    "file": "clmidwaysgreatesthitsn64.html",
+    "url": "games/clmidwaysgreatesthitsn64.html"
+  },
+  {
+    "name": "Minceraft I Not Mine V6 (1)",
+    "file": "clMinceraft-I-NotMine_V6(1).html",
+    "url": "games/clMinceraft-I-NotMine_V6(1).html"
+  },
+  {
+    "name": "mindwave",
+    "file": "clmindwave.html",
+    "url": "games/clmindwave.html"
+  },
+  {
+    "name": "minecaves",
+    "file": "clminecaves.html",
+    "url": "games/clminecaves.html"
+  },
+  {
+    "name": "minicrossword",
+    "file": "clminicrossword.html",
+    "url": "games/clminicrossword.html"
+  },
+  {
+    "name": "miniflips",
+    "file": "clminiflips.html",
+    "url": "games/clminiflips.html"
+  },
+  {
+    "name": "mk64ampedup",
+    "file": "clmk64ampedup.html",
+    "url": "games/clmk64ampedup.html"
+  },
+  {
+    "name": "mmbn3w",
+    "file": "clmmbn3w.html",
+    "url": "games/clmmbn3w.html"
+  },
+  {
+    "name": "mmbn4bm",
+    "file": "clmmbn4bm.html",
+    "url": "games/clmmbn4bm.html"
+  },
+  {
+    "name": "mmbn4rs",
+    "file": "clmmbn4rs.html",
+    "url": "games/clmmbn4rs.html"
+  },
+  {
+    "name": "mmbnws",
+    "file": "clmmbnws.html",
+    "url": "games/clmmbnws.html"
+  },
+  {
+    "name": "mmsf2zxn",
+    "file": "clmmsf2zxn.html",
+    "url": "games/clmmsf2zxn.html"
+  },
+  {
+    "name": "mmsfp",
+    "file": "clmmsfp.html",
+    "url": "games/clmmsfp.html"
+  },
+  {
+    "name": "mo64 (1)",
+    "file": "clmo64 (1).html",
+    "url": "games/clmo64 (1).html"
+  },
+  {
+    "name": "mo64 (2)",
+    "file": "clmo64 (2).html",
+    "url": "games/clmo64 (2).html"
+  },
+  {
+    "name": "mo64 (1) (2)",
+    "file": "clmo64(1).html",
+    "url": "games/clmo64(1).html"
+  },
+  {
+    "name": "mo64",
+    "file": "clmo64.html",
+    "url": "games/clmo64.html"
+  },
+  {
+    "name": "mobiusrevolution",
+    "file": "clmobiusrevolution.html",
+    "url": "games/clmobiusrevolution.html"
+  },
+  {
+    "name": "modernclientv2",
+    "file": "clmodernclientv2.html",
+    "url": "games/clmodernclientv2.html"
+  },
+  {
+    "name": "Moemon Emerald Vanilla+ (v110)",
+    "file": "clMoemon Emerald Vanilla+ (v110).html",
+    "url": "games/clMoemon Emerald Vanilla+ (v110).html"
+  },
+  {
+    "name": "momimsleeping",
+    "file": "clmomimsleeping.html",
+    "url": "games/clmomimsleeping.html"
+  },
+  {
+    "name": "monsterswing",
+    "file": "clmonsterswing.html",
+    "url": "games/clmonsterswing.html"
+  },
+  {
+    "name": "monstertracks",
+    "file": "clmonstertracks.html",
+    "url": "games/clmonstertracks.html"
+  },
+  {
+    "name": "monstertruckcurfew",
+    "file": "clmonstertruckcurfew.html",
+    "url": "games/clmonstertruckcurfew.html"
+  },
+  {
+    "name": "moonemeraldextremerandomizer",
+    "file": "clmoonemeraldextremerandomizer.html",
+    "url": "games/clmoonemeraldextremerandomizer.html"
+  },
+  {
+    "name": "mortalkombat",
+    "file": "clmortalkombat.html",
+    "url": "games/clmortalkombat.html"
+  },
+  {
+    "name": "mrdriller",
+    "file": "clmrdriller.html",
+    "url": "games/clmrdriller.html"
+  },
+  {
+    "name": "mrmine",
+    "file": "clmrmine.html",
+    "url": "games/clmrmine.html"
+  },
+  {
+    "name": "mvpbaseball",
+    "file": "clmvpbaseball.html",
+    "url": "games/clmvpbaseball.html"
+  },
+  {
+    "name": "mvsc",
+    "file": "clmvsc.html",
+    "url": "games/clmvsc.html"
+  },
+  {
+    "name": "NB Ahangtime",
+    "file": "clNBAhangtime.html",
+    "url": "games/clNBAhangtime.html"
+  },
+  {
+    "name": "NB Ajam",
+    "file": "clNBAjam.html",
+    "url": "games/clNBAjam.html"
+  },
+  {
+    "name": "nbajam TE",
+    "file": "clnbajamTE.html",
+    "url": "games/clnbajamTE.html"
+  },
+  {
+    "name": "nbalive2000",
+    "file": "clnbalive2000.html",
+    "url": "games/clnbalive2000.html"
+  },
+  {
+    "name": "neonrider",
+    "file": "clneonrider.html",
+    "url": "games/clneonrider.html"
+  },
+  {
+    "name": "New Super Mario World2 Aroundthe World",
+    "file": "clNewSuperMarioWorld2AroundtheWorld.html",
+    "url": "games/clNewSuperMarioWorld2AroundtheWorld.html"
+  },
+  {
+    "name": "nfsmostwanted",
+    "file": "clnfsmostwanted.html",
+    "url": "games/clnfsmostwanted.html"
+  },
+  {
+    "name": "nfsporcheunleashed",
+    "file": "clnfsporcheunleashed.html",
+    "url": "games/clnfsporcheunleashed.html"
+  },
+  {
+    "name": "nfsunderground",
+    "file": "clnfsunderground.html",
+    "url": "games/clnfsunderground.html"
+  },
+  {
+    "name": "nfsunderground2",
+    "file": "clnfsunderground2.html",
+    "url": "games/clnfsunderground2.html"
+  },
+  {
+    "name": "ngon",
+    "file": "clngon.html",
+    "url": "games/clngon.html"
+  },
+  {
+    "name": "nguidle",
+    "file": "clnguidle.html",
+    "url": "games/clnguidle.html"
+  },
+  {
+    "name": "nhl2002",
+    "file": "clnhl2002.html",
+    "url": "games/clnhl2002.html"
+  },
+  {
+    "name": "nhl98",
+    "file": "clnhl98.html",
+    "url": "games/clnhl98.html"
+  },
+  {
+    "name": "Nicktoons Freeze Frame Frenzy",
+    "file": "clNicktoonsFreezeFrameFrenzy.html",
+    "url": "games/clNicktoonsFreezeFrameFrenzy.html"
+  },
+  {
+    "name": "nightcatsurvival",
+    "file": "clnightcatsurvival.html",
+    "url": "games/clnightcatsurvival.html"
+  },
+  {
+    "name": "ninjaobbyparkor",
+    "file": "clninjaobbyparkor.html",
+    "url": "games/clninjaobbyparkor.html"
+  },
+  {
+    "name": "nintendogslab",
+    "file": "clnintendogslab.html",
+    "url": "games/clnintendogslab.html"
+  },
+  {
+    "name": "novaclient",
+    "file": "clnovaclient.html",
+    "url": "games/clnovaclient.html"
+  },
+  {
+    "name": "nplus",
+    "file": "clnplus.html",
+    "url": "games/clnplus.html"
+  },
+  {
+    "name": "nubbysnumberfactory",
+    "file": "clnubbysnumberfactory.html",
+    "url": "games/clnubbysnumberfactory.html"
+  },
+  {
+    "name": "obby1jumpperclick",
+    "file": "clobby1jumpperclick.html",
+    "url": "games/clobby1jumpperclick.html"
+  },
+  {
+    "name": "obby456",
+    "file": "clobby456.html",
+    "url": "games/clobby456.html"
+  },
+  {
+    "name": "obbyrainbowtower",
+    "file": "clobbyrainbowtower.html",
+    "url": "games/clobbyrainbowtower.html"
+  },
+  {
+    "name": "ohflip",
+    "file": "clohflip.html",
+    "url": "games/clohflip.html"
+  },
+  {
+    "name": "omnipresent",
+    "file": "clomnipresent.html",
+    "url": "games/clomnipresent.html"
+  },
+  {
+    "name": "onepiece",
+    "file": "clonepiece.html",
+    "url": "games/clonepiece.html"
+  },
+  {
+    "name": "opposumcountry",
+    "file": "clopposumcountry.html",
+    "url": "games/clopposumcountry.html"
+  },
+  {
+    "name": "Orange Roulette",
+    "file": "clOrangeRoulette.html",
+    "url": "games/clOrangeRoulette.html"
+  },
+  {
+    "name": "osu",
+    "file": "closu.html",
+    "url": "games/closu.html"
+  },
+  {
+    "name": "outhold",
+    "file": "clouthold.html",
+    "url": "games/clouthold.html"
+  },
+  {
+    "name": "Outrun Genesis",
+    "file": "clOutrunGenesis.html",
+    "url": "games/clOutrunGenesis.html"
+  },
+  {
+    "name": "overburden",
+    "file": "cloverburden.html",
+    "url": "games/cloverburden.html"
+  },
+  {
+    "name": "pacmana",
+    "file": "clpacmana.html",
+    "url": "games/clpacmana.html"
+  },
+  {
+    "name": "pacmanworld3",
+    "file": "clpacmanworld3.html",
+    "url": "games/clpacmanworld3.html"
+  },
+  {
+    "name": "pacmanworldg",
+    "file": "clpacmanworldg.html",
+    "url": "games/clpacmanworldg.html"
+  },
+  {
+    "name": "papasburger IIIAAAAA",
+    "file": "clpapasburgerIIIAAAAA.html",
+    "url": "games/clpapasburgerIIIAAAAA.html"
+  },
+  {
+    "name": "papastacomia",
+    "file": "clpapastacomia.html",
+    "url": "games/clpapastacomia.html"
+  },
+  {
+    "name": "papermario",
+    "file": "clpapermario.html",
+    "url": "games/clpapermario.html"
+  },
+  {
+    "name": "Paper Mario DSE",
+    "file": "clPaperMarioDSE.html",
+    "url": "games/clPaperMarioDSE.html"
+  },
+  {
+    "name": "papermariopromode",
+    "file": "clpapermariopromode.html",
+    "url": "games/clpapermariopromode.html"
+  },
+  {
+    "name": "papermariottyd",
+    "file": "clpapermariottyd.html",
+    "url": "games/clpapermariottyd.html"
+  },
+  {
+    "name": "parappatherapperalt",
+    "file": "clparappatherapperalt.html",
+    "url": "games/clparappatherapperalt.html"
+  },
+  {
+    "name": "partnersintime",
+    "file": "clpartnersintime.html",
+    "url": "games/clpartnersintime.html"
+  },
+  {
+    "name": "pepsiman",
+    "file": "clpepsiman.html",
+    "url": "games/clpepsiman.html"
+  },
+  {
+    "name": "perfectdark",
+    "file": "clperfectdark.html",
+    "url": "games/clperfectdark.html"
+  },
+  {
+    "name": "persona",
+    "file": "clpersona.html",
+    "url": "games/clpersona.html"
+  },
+  {
+    "name": "personaalt",
+    "file": "clpersonaalt.html",
+    "url": "games/clpersonaalt.html"
+  },
+  {
+    "name": "phantasystar",
+    "file": "clphantasystar.html",
+    "url": "games/clphantasystar.html"
+  },
+  {
+    "name": "phantasystar3",
+    "file": "clphantasystar3.html",
+    "url": "games/clphantasystar3.html"
+  },
+  {
+    "name": "phantasystar4",
+    "file": "clphantasystar4.html",
+    "url": "games/clphantasystar4.html"
+  },
+  {
+    "name": "pheonixjusticeforall",
+    "file": "clpheonixjusticeforall.html",
+    "url": "games/clpheonixjusticeforall.html"
+  },
+  {
+    "name": "pheonixrightaceattorny",
+    "file": "clpheonixrightaceattorny.html",
+    "url": "games/clpheonixrightaceattorny.html"
+  },
+  {
+    "name": "pinballnes",
+    "file": "clpinballnes.html",
+    "url": "games/clpinballnes.html"
+  },
+  {
+    "name": "pint",
+    "file": "clpint.html",
+    "url": "games/clpint.html"
+  },
+  {
+    "name": "pkmnarutoans",
+    "file": "clpkmnarutoans.html",
+    "url": "games/clpkmnarutoans.html"
+  },
+  {
+    "name": "planetlife",
+    "file": "clplanetlife.html",
+    "url": "games/clplanetlife.html"
+  },
+  {
+    "name": "pokeacademylifeforever",
+    "file": "clpokeacademylifeforever.html",
+    "url": "games/clpokeacademylifeforever.html"
+  },
+  {
+    "name": "pokeaestheticred",
+    "file": "clpokeaestheticred.html",
+    "url": "games/clpokeaestheticred.html"
+  },
+  {
+    "name": "pokebattlefact",
+    "file": "clpokebattlefact.html",
+    "url": "games/clpokebattlefact.html"
+  },
+  {
+    "name": "pokeblack2",
+    "file": "clpokeblack2.html",
+    "url": "games/clpokeblack2.html"
+  },
+  {
+    "name": "pokeblack2alt",
+    "file": "clpokeblack2alt.html",
+    "url": "games/clpokeblack2alt.html"
+  },
+  {
+    "name": "pokeblue",
+    "file": "clpokeblue.html",
+    "url": "games/clpokeblue.html"
+  },
+  {
+    "name": "pokeeliteredux",
+    "file": "clpokeeliteredux.html",
+    "url": "games/clpokeeliteredux.html"
+  },
+  {
+    "name": "pokeemeraldflow",
+    "file": "clpokeemeraldflow.html",
+    "url": "games/clpokeemeraldflow.html"
+  },
+  {
+    "name": "pokeemeraldimperium",
+    "file": "clpokeemeraldimperium.html",
+    "url": "games/clpokeemeraldimperium.html"
+  },
+  {
+    "name": "pokeflora",
+    "file": "clpokeflora.html",
+    "url": "games/clpokeflora.html"
+  },
+  {
+    "name": "pokefrlgplus",
+    "file": "clpokefrlgplus.html",
+    "url": "games/clpokefrlgplus.html"
+  },
+  {
+    "name": "pokegoldenshield",
+    "file": "clpokegoldenshield.html",
+    "url": "games/clpokegoldenshield.html"
+  },
+  {
+    "name": "pokelightplatinum",
+    "file": "clpokelightplatinum.html",
+    "url": "games/clpokelightplatinum.html"
+  },
+  {
+    "name": "pokelowbudgetcrystal",
+    "file": "clpokelowbudgetcrystal.html",
+    "url": "games/clpokelowbudgetcrystal.html"
+  },
+  {
+    "name": "pokemirrorgold",
+    "file": "clpokemirrorgold.html",
+    "url": "games/clpokemirrorgold.html"
+  },
+  {
+    "name": "pokemodernemerald",
+    "file": "clpokemodernemerald.html",
+    "url": "games/clpokemodernemerald.html"
+  },
+  {
+    "name": "pokemonamnesia",
+    "file": "clpokemonamnesia.html",
+    "url": "games/clpokemonamnesia.html"
+  },
+  {
+    "name": "pokemonclover",
+    "file": "clpokemonclover.html",
+    "url": "games/clpokemonclover.html"
+  },
+  {
+    "name": "pokemoncrystal",
+    "file": "clpokemoncrystal.html",
+    "url": "games/clpokemoncrystal.html"
+  },
+  {
+    "name": "pokemonemerald",
+    "file": "clpokemonemerald.html",
+    "url": "games/clpokemonemerald.html"
+  },
+  {
+    "name": "pokemonemeraldimperium",
+    "file": "clpokemonemeraldimperium.html",
+    "url": "games/clpokemonemeraldimperium.html"
+  },
+  {
+    "name": "pokemonevolvedsfdgsdfs",
+    "file": "clpokemonevolvedsfdgsdfs.html",
+    "url": "games/clpokemonevolvedsfdgsdfs.html"
+  },
+  {
+    "name": "pokemonfirered",
+    "file": "clpokemonfirered.html",
+    "url": "games/clpokemonfirered.html"
+  },
+  {
+    "name": "pokemongold",
+    "file": "clpokemongold.html",
+    "url": "games/clpokemongold.html"
+  },
+  {
+    "name": "pokemonkaizoironfirered",
+    "file": "clpokemonkaizoironfirered.html",
+    "url": "games/clpokemonkaizoironfirered.html"
+  },
+  {
+    "name": "pokemonroaringred",
+    "file": "clpokemonroaringred.html",
+    "url": "games/clpokemonroaringred.html"
+  },
+  {
+    "name": "Pokemonrocketedition",
+    "file": "clPokemonrocketedition.html",
+    "url": "games/clPokemonrocketedition.html"
+  },
+  {
+    "name": "pokemonruby",
+    "file": "clpokemonruby.html",
+    "url": "games/clpokemonruby.html"
+  },
+  {
+    "name": "pokemonsapphire",
+    "file": "clpokemonsapphire.html",
+    "url": "games/clpokemonsapphire.html"
+  },
+  {
+    "name": "pokemonshinsigma",
+    "file": "clpokemonshinsigma.html",
+    "url": "games/clpokemonshinsigma.html"
+  },
+  {
+    "name": "pokemonsmred",
+    "file": "clpokemonsmred.html",
+    "url": "games/clpokemonsmred.html"
+  },
+  {
+    "name": "pokemonsnap",
+    "file": "clpokemonsnap.html",
+    "url": "games/clpokemonsnap.html"
+  },
+  {
+    "name": "pokemonsors",
+    "file": "clpokemonsors.html",
+    "url": "games/clpokemonsors.html"
+  },
+  {
+    "name": "pokemonsors2",
+    "file": "clpokemonsors2.html",
+    "url": "games/clpokemonsors2.html"
+  },
+  {
+    "name": "pokemonultimatefusion",
+    "file": "clpokemonultimatefusion.html",
+    "url": "games/clpokemonultimatefusion.html"
+  },
+  {
+    "name": "pokemonunbound",
+    "file": "clpokemonunbound.html",
+    "url": "games/clpokemonunbound.html"
+  },
+  {
+    "name": "pokemonvolume3",
+    "file": "clpokemonvolume3.html",
+    "url": "games/clpokemonvolume3.html"
+  },
+  {
+    "name": "pokemonvolume4",
+    "file": "clpokemonvolume4.html",
+    "url": "games/clpokemonvolume4.html"
+  },
+  {
+    "name": "pokepath",
+    "file": "clpokepath.html",
+    "url": "games/clpokepath.html"
+  },
+  {
+    "name": "pokepearl",
+    "file": "clpokepearl.html",
+    "url": "games/clpokepearl.html"
+  },
+  {
+    "name": "pokeperfectemerald",
+    "file": "clpokeperfectemerald.html",
+    "url": "games/clpokeperfectemerald.html"
+  },
+  {
+    "name": "pokepicross",
+    "file": "clpokepicross.html",
+    "url": "games/clpokepicross.html"
+  },
+  {
+    "name": "pokeplatinumrandomized",
+    "file": "clpokeplatinumrandomized.html",
+    "url": "games/clpokeplatinumrandomized.html"
+  },
+  {
+    "name": "pokepureblue",
+    "file": "clpokepureblue.html",
+    "url": "games/clpokepureblue.html"
+  },
+  {
+    "name": "pokepurered",
+    "file": "clpokepurered.html",
+    "url": "games/clpokepurered.html"
+  },
+  {
+    "name": "pokered",
+    "file": "clpokered.html",
+    "url": "games/clpokered.html"
+  },
+  {
+    "name": "pokerowe",
+    "file": "clpokerowe.html",
+    "url": "games/clpokerowe.html"
+  },
+  {
+    "name": "pokescorchedsilver",
+    "file": "clpokescorchedsilver.html",
+    "url": "games/clpokescorchedsilver.html"
+  },
+  {
+    "name": "poketoomanytypes2",
+    "file": "clpoketoomanytypes2.html",
+    "url": "games/clpoketoomanytypes2.html"
+  },
+  {
+    "name": "pokeultraviolet",
+    "file": "clpokeultraviolet.html",
+    "url": "games/clpokeultraviolet.html"
+  },
+  {
+    "name": "pokevega",
+    "file": "clpokevega.html",
+    "url": "games/clpokevega.html"
+  },
+  {
+    "name": "pokewhite",
+    "file": "clpokewhite.html",
+    "url": "games/clpokewhite.html"
+  },
+  {
+    "name": "pokewhite2alt",
+    "file": "clpokewhite2alt.html",
+    "url": "games/clpokewhite2alt.html"
+  },
+  {
+    "name": "pokeyellowlegacy",
+    "file": "clpokeyellowlegacy.html",
+    "url": "games/clpokeyellowlegacy.html"
+  },
+  {
+    "name": "Pokémon Emerald Rush Edition (20)",
+    "file": "clPokémon Emerald Rush Edition (20).html",
+    "url": "games/clPokémon Emerald Rush Edition (20).html"
+  },
+  {
+    "name": "Pokémon Trade& Stache (V1.1)",
+    "file": "clPokémon Trade&_Stache (V1.1).html",
+    "url": "games/clPokémon Trade&_Stache (V1.1).html"
+  },
+  {
+    "name": "Pokémon TWO (v1.1)",
+    "file": "clPokémon TWO (v1.1).html",
+    "url": "games/clPokémon TWO (v1.1).html"
+  },
+  {
+    "name": "Pokémon TWO (v11)",
+    "file": "clPokémon TWO (v11).html",
+    "url": "games/clPokémon TWO (v11).html"
+  },
+  {
+    "name": "Pokémonstunningsteel",
+    "file": "clPokémonstunningsteel.html",
+    "url": "games/clPokémonstunningsteel.html"
+  },
+  {
+    "name": "polytrackbutnotflagged (2)",
+    "file": "clpolytrackbutnotflagged (2).html",
+    "url": "games/clpolytrackbutnotflagged (2).html"
+  },
+  {
+    "name": "polytrackworksnow",
+    "file": "clpolytrackworksnow.html",
+    "url": "games/clpolytrackworksnow.html"
+  },
+  {
+    "name": "pomgetsinternet",
+    "file": "clpomgetsinternet.html",
+    "url": "games/clpomgetsinternet.html"
+  },
+  {
+    "name": "portraitofruin",
+    "file": "clportraitofruin.html",
+    "url": "games/clportraitofruin.html"
+  },
+  {
+    "name": "pottyracers",
+    "file": "clpottyracers.html",
+    "url": "games/clpottyracers.html"
+  },
+  {
+    "name": "Pou",
+    "file": "clPou.html",
+    "url": "games/clPou.html"
+  },
+  {
+    "name": "powerslave",
+    "file": "clpowerslave.html",
+    "url": "games/clpowerslave.html"
+  },
+  {
+    "name": "prankcalltungtungtungsahurclicker",
+    "file": "clprankcalltungtungtungsahurclicker.html",
+    "url": "games/clprankcalltungtungtungsahurclicker.html"
+  },
+  {
+    "name": "professorlaytonandthecuriousvillage",
+    "file": "clprofessorlaytonandthecuriousvillage.html",
+    "url": "games/clprofessorlaytonandthecuriousvillage.html"
+  },
+  {
+    "name": "prowrestling",
+    "file": "clprowrestling.html",
+    "url": "games/clprowrestling.html"
+  },
+  {
+    "name": "puckman",
+    "file": "clpuckman.html",
+    "url": "games/clpuckman.html"
+  },
+  {
+    "name": "punchout",
+    "file": "clpunchout.html",
+    "url": "games/clpunchout.html"
+  },
+  {
+    "name": "punchthetrump",
+    "file": "clpunchthetrump.html",
+    "url": "games/clpunchthetrump.html"
+  },
+  {
+    "name": "qtrewired",
+    "file": "clqtrewired.html",
+    "url": "games/clqtrewired.html"
+  },
+  {
+    "name": "quake",
+    "file": "clquake.html",
+    "url": "games/clquake.html"
+  },
+  {
+    "name": "quake2",
+    "file": "clquake2.html",
+    "url": "games/clquake2.html"
+  },
+  {
+    "name": "quake3",
+    "file": "clquake3.html",
+    "url": "games/clquake3.html"
+  },
+  {
+    "name": "Quantum Clicker",
+    "file": "clQuantumClicker.html",
+    "url": "games/clQuantumClicker.html"
+  },
+  {
+    "name": "ragdollachivement",
+    "file": "clragdollachivement.html",
+    "url": "games/clragdollachivement.html"
+  },
+  {
+    "name": "ragdolldrop",
+    "file": "clragdolldrop.html",
+    "url": "games/clragdolldrop.html"
+  },
+  {
+    "name": "ragdollhit",
+    "file": "clragdollhit.html",
+    "url": "games/clragdollhit.html"
+  },
+  {
+    "name": "rainbowsix",
+    "file": "clrainbowsix.html",
+    "url": "games/clrainbowsix.html"
+  },
+  {
+    "name": "rainbowsixalt",
+    "file": "clrainbowsixalt.html",
+    "url": "games/clrainbowsixalt.html"
+  },
+  {
+    "name": "raldiscrackhouse",
+    "file": "clraldiscrackhouse.html",
+    "url": "games/clraldiscrackhouse.html"
+  },
+  {
+    "name": "rayman",
+    "file": "clrayman.html",
+    "url": "games/clrayman.html"
+  },
+  {
+    "name": "re3",
+    "file": "clre3.html",
+    "url": "games/clre3.html"
+  },
+  {
+    "name": "reacticore",
+    "file": "clreacticore.html",
+    "url": "games/clreacticore.html"
+  },
+  {
+    "name": "residentevil2d2",
+    "file": "clresidentevil2d2.html",
+    "url": "games/clresidentevil2d2.html"
+  },
+  {
+    "name": "rewrite2",
+    "file": "clrewrite2.html",
+    "url": "games/clrewrite2.html"
+  },
+  {
+    "name": "rhythmheaven",
+    "file": "clrhythmheaven.html",
+    "url": "games/clrhythmheaven.html"
+  },
+  {
+    "name": "risehigher",
+    "file": "clrisehigher.html",
+    "url": "games/clrisehigher.html"
+  },
+  {
+    "name": "rocketgoalio",
+    "file": "clrocketgoalio.html",
+    "url": "games/clrocketgoalio.html"
+  },
+  {
+    "name": "rocketknight2 (1)",
+    "file": "clrocketknight2 (1).html",
+    "url": "games/clrocketknight2 (1).html"
+  },
+  {
+    "name": "rocketknight2 (1) (2)",
+    "file": "clrocketknight2(1).html",
+    "url": "games/clrocketknight2(1).html"
+  },
+  {
+    "name": "rocketknight2 (2)",
+    "file": "clrocketknight2(2).html",
+    "url": "games/clrocketknight2(2).html"
+  },
+  {
+    "name": "rocketknight2",
+    "file": "clrocketknight2.html",
+    "url": "games/clrocketknight2.html"
+  },
+  {
+    "name": "rooftoprun",
+    "file": "clrooftoprun.html",
+    "url": "games/clrooftoprun.html"
+  },
+  {
+    "name": "roulettehero",
+    "file": "clroulettehero.html",
+    "url": "games/clroulettehero.html"
+  },
+  {
+    "name": "rubbletroublenewyork",
+    "file": "clrubbletroublenewyork.html",
+    "url": "games/clrubbletroublenewyork.html"
+  },
+  {
+    "name": "russiansandbox",
+    "file": "clrussiansandbox.html",
+    "url": "games/clrussiansandbox.html"
+  },
+  {
+    "name": "sandstone",
+    "file": "clsandstone.html",
+    "url": "games/clsandstone.html"
+  },
+  {
+    "name": "santy",
+    "file": "clsanty.html",
+    "url": "games/clsanty.html"
+  },
+  {
+    "name": "satryn",
+    "file": "clsatryn.html",
+    "url": "games/clsatryn.html"
+  },
+  {
+    "name": "sayorisnotebook",
+    "file": "clsayorisnotebook.html",
+    "url": "games/clsayorisnotebook.html"
+  },
+  {
+    "name": "scalethedepths",
+    "file": "clscalethedepths.html",
+    "url": "games/clscalethedepths.html"
+  },
+  {
+    "name": "scarletandviolet",
+    "file": "clscarletandviolet.html",
+    "url": "games/clscarletandviolet.html"
+  },
+  {
+    "name": "scaryshawarma",
+    "file": "clscaryshawarma.html",
+    "url": "games/clscaryshawarma.html"
+  },
+  {
+    "name": "scoobydoocreepyrun",
+    "file": "clscoobydoocreepyrun.html",
+    "url": "games/clscoobydoocreepyrun.html"
+  },
+  {
+    "name": "scoobydoozombiehunter",
+    "file": "clscoobydoozombiehunter.html",
+    "url": "games/clscoobydoozombiehunter.html"
+  },
+  {
+    "name": "scribblenauts",
+    "file": "clscribblenauts.html",
+    "url": "games/clscribblenauts.html"
+  },
+  {
+    "name": "sega2gg",
+    "file": "clsega2gg.html",
+    "url": "games/clsega2gg.html"
+  },
+  {
+    "name": "Sega Sonic The Hedgehog",
+    "file": "clSegaSonicTheHedgehog.html",
+    "url": "games/clSegaSonicTheHedgehog.html"
+  },
+  {
+    "name": "self",
+    "file": "clself.html",
+    "url": "games/clself.html"
+  },
+  {
+    "name": "sfkleague",
+    "file": "clsfkleague.html",
+    "url": "games/clsfkleague.html"
+  },
+  {
+    "name": "shadowcourier",
+    "file": "clshadowcourier.html",
+    "url": "games/clshadowcourier.html"
+  },
+  {
+    "name": "shadowdancer",
+    "file": "clshadowdancer.html",
+    "url": "games/clshadowdancer.html"
+  },
+  {
+    "name": "shantaegb",
+    "file": "clshantaegb.html",
+    "url": "games/clshantaegb.html"
+  },
+  {
+    "name": "shinobi",
+    "file": "clshinobi.html",
+    "url": "games/clshinobi.html"
+  },
+  {
+    "name": "shinobi3",
+    "file": "clshinobi3.html",
+    "url": "games/clshinobi3.html"
+  },
+  {
+    "name": "shrek 2",
+    "file": "clshrek-2.html",
+    "url": "games/clshrek-2.html"
+  },
+  {
+    "name": "sidepocket",
+    "file": "clsidepocket.html",
+    "url": "games/clsidepocket.html"
+  },
+  {
+    "name": "silenthill",
+    "file": "clsilenthill.html",
+    "url": "games/clsilenthill.html"
+  },
+  {
+    "name": "silenthillalt",
+    "file": "clsilenthillalt.html",
+    "url": "games/clsilenthillalt.html"
+  },
+  {
+    "name": "simcity64",
+    "file": "clsimcity64.html",
+    "url": "games/clsimcity64.html"
+  },
+  {
+    "name": "simpsonsarcade",
+    "file": "clsimpsonsarcade.html",
+    "url": "games/clsimpsonsarcade.html"
+  },
+  {
+    "name": "skateit",
+    "file": "clskateit.html",
+    "url": "games/clskateit.html"
+  },
+  {
+    "name": "skinwalker",
+    "file": "clskinwalker.html",
+    "url": "games/clskinwalker.html"
+  },
+  {
+    "name": "skyfactory",
+    "file": "clskyfactory.html",
+    "url": "games/clskyfactory.html"
+  },
+  {
+    "name": "Sky Riders",
+    "file": "clSkyRiders.html",
+    "url": "games/clSkyRiders.html"
+  },
+  {
+    "name": "skywire2",
+    "file": "clskywire2.html",
+    "url": "games/clskywire2.html"
+  },
+  {
+    "name": "slalomnes",
+    "file": "clslalomnes.html",
+    "url": "games/clslalomnes.html"
+  },
+  {
+    "name": "slenderman",
+    "file": "clslenderman.html",
+    "url": "games/clslenderman.html"
+  },
+  {
+    "name": "slendytubbies",
+    "file": "clslendytubbies.html",
+    "url": "games/clslendytubbies.html"
+  },
+  {
+    "name": "SM64 Land",
+    "file": "clSM64Land.html",
+    "url": "games/clSM64Land.html"
+  },
+  {
+    "name": "sm64lastimpact",
+    "file": "clsm64lastimpact.html",
+    "url": "games/clsm64lastimpact.html"
+  },
+  {
+    "name": "sm64liminaldream",
+    "file": "clsm64liminaldream.html",
+    "url": "games/clsm64liminaldream.html"
+  },
+  {
+    "name": "sm64oot",
+    "file": "clsm64oot.html",
+    "url": "games/clsm64oot.html"
+  },
+  {
+    "name": "sm64yscaled",
+    "file": "clsm64yscaled.html",
+    "url": "games/clsm64yscaled.html"
+  },
+  {
+    "name": "smadvance2",
+    "file": "clsmadvance2.html",
+    "url": "games/clsmadvance2.html"
+  },
+  {
+    "name": "smadvance3",
+    "file": "clsmadvance3.html",
+    "url": "games/clsmadvance3.html"
+  },
+  {
+    "name": "smashremix",
+    "file": "clsmashremix.html",
+    "url": "games/clsmashremix.html"
+  },
+  {
+    "name": "smb12",
+    "file": "clsmb12.html",
+    "url": "games/clsmb12.html"
+  },
+  {
+    "name": "smbcrossover",
+    "file": "clsmbcrossover.html",
+    "url": "games/clsmbcrossover.html"
+  },
+  {
+    "name": "snowbros (1)",
+    "file": "clsnowbros(1).html",
+    "url": "games/clsnowbros(1).html"
+  },
+  {
+    "name": "snowbros",
+    "file": "clsnowbros.html",
+    "url": "games/clsnowbros.html"
+  },
+  {
+    "name": "snowrid",
+    "file": "clsnowrid.html",
+    "url": "games/clsnowrid.html"
+  },
+  {
+    "name": "snowrideee",
+    "file": "clsnowrideee.html",
+    "url": "games/clsnowrideee.html"
+  },
+  {
+    "name": "solstice",
+    "file": "clsolstice.html",
+    "url": "games/clsolstice.html"
+  },
+  {
+    "name": "somari",
+    "file": "clsomari.html",
+    "url": "games/clsomari.html"
+  },
+  {
+    "name": "somari64",
+    "file": "clsomari64.html",
+    "url": "games/clsomari64.html"
+  },
+  {
+    "name": "sonic1contemporary",
+    "file": "clsonic1contemporary.html",
+    "url": "games/clsonic1contemporary.html"
+  },
+  {
+    "name": "sonic1mobile",
+    "file": "clsonic1mobile.html",
+    "url": "games/clsonic1mobile.html"
+  },
+  {
+    "name": "Sonic1 Score Rush",
+    "file": "clSonic1ScoreRush.html",
+    "url": "games/clSonic1ScoreRush.html"
+  },
+  {
+    "name": "sonic2mobile",
+    "file": "clsonic2mobile.html",
+    "url": "games/clsonic2mobile.html"
+  },
+  {
+    "name": "sonic2pinkedition",
+    "file": "clsonic2pinkedition.html",
+    "url": "games/clsonic2pinkedition.html"
+  },
+  {
+    "name": "Sonic2 Score Rush",
+    "file": "clSonic2ScoreRush.html",
+    "url": "games/clSonic2ScoreRush.html"
+  },
+  {
+    "name": "sonic3dblastdx",
+    "file": "clsonic3dblastdx.html",
+    "url": "games/clsonic3dblastdx.html"
+  },
+  {
+    "name": "sonicadvance2",
+    "file": "clsonicadvance2.html",
+    "url": "games/clsonicadvance2.html"
+  },
+  {
+    "name": "sonicadvance2sp",
+    "file": "clsonicadvance2sp.html",
+    "url": "games/clsonicadvance2sp.html"
+  },
+  {
+    "name": "sonicandashuro",
+    "file": "clsonicandashuro.html",
+    "url": "games/clsonicandashuro.html"
+  },
+  {
+    "name": "sonicandfallingstar",
+    "file": "clsonicandfallingstar.html",
+    "url": "games/clsonicandfallingstar.html"
+  },
+  {
+    "name": "sonicandknuckles",
+    "file": "clsonicandknuckles.html",
+    "url": "games/clsonicandknuckles.html"
+  },
+  {
+    "name": "soniccd",
+    "file": "clsoniccd.html",
+    "url": "games/clsoniccd.html"
+  },
+  {
+    "name": "sonicclassicheroes (1)",
+    "file": "clsonicclassicheroes (1).html",
+    "url": "games/clsonicclassicheroes (1).html"
+  },
+  {
+    "name": "sonicclassicheroes (1) (2)",
+    "file": "clsonicclassicheroes(1).html",
+    "url": "games/clsonicclassicheroes(1).html"
+  },
+  {
+    "name": "sonicclassicheroes (2)",
+    "file": "clsonicclassicheroes(2).html",
+    "url": "games/clsonicclassicheroes(2).html"
+  },
+  {
+    "name": "sonicclassicheroes",
+    "file": "clsonicclassicheroes.html",
+    "url": "games/clsonicclassicheroes.html"
+  },
+  {
+    "name": "Sonic Classics",
+    "file": "clSonicClassics.html",
+    "url": "games/clSonicClassics.html"
+  },
+  {
+    "name": "soniccolors",
+    "file": "clsoniccolors.html",
+    "url": "games/clsoniccolors.html"
+  },
+  {
+    "name": "sonicdeltaorigins",
+    "file": "clsonicdeltaorigins.html",
+    "url": "games/clsonicdeltaorigins.html"
+  },
+  {
+    "name": "sonicdrift2",
+    "file": "clsonicdrift2.html",
+    "url": "games/clsonicdrift2.html"
+  },
+  {
+    "name": "sonicerazor",
+    "file": "clsonicerazor.html",
+    "url": "games/clsonicerazor.html"
+  },
+  {
+    "name": "sonicgg",
+    "file": "clsonicgg.html",
+    "url": "games/clsonicgg.html"
+  },
+  {
+    "name": "Sonic In SM64",
+    "file": "clSonicInSM64.html",
+    "url": "games/clSonicInSM64.html"
+  },
+  {
+    "name": "Sonic In SM64 Plus",
+    "file": "clSonicInSM64Plus.html",
+    "url": "games/clSonicInSM64Plus.html"
+  },
+  {
+    "name": "Sonicin SMW (2)",
+    "file": "clSonicinSMW (2).html",
+    "url": "games/clSonicinSMW (2).html"
+  },
+  {
+    "name": "Sonicin SMW (1)",
+    "file": "clSonicinSMW(1).html",
+    "url": "games/clSonicinSMW(1).html"
+  },
+  {
+    "name": "sonicmaniaplus",
+    "file": "clsonicmaniaplus.html",
+    "url": "games/clsonicmaniaplus.html"
+  },
+  {
+    "name": "sonicmegamix",
+    "file": "clsonicmegamix.html",
+    "url": "games/clsonicmegamix.html"
+  },
+  {
+    "name": "sonicralt",
+    "file": "clsonicralt.html",
+    "url": "games/clsonicralt.html"
+  },
+  {
+    "name": "sonicscorchedquest",
+    "file": "clsonicscorchedquest.html",
+    "url": "games/clsonicscorchedquest.html"
+  },
+  {
+    "name": "sortthecourt",
+    "file": "clsortthecourt.html",
+    "url": "games/clsortthecourt.html"
+  },
+  {
+    "name": "sotn",
+    "file": "clsotn.html",
+    "url": "games/clsotn.html"
+  },
+  {
+    "name": "soundboard",
+    "file": "clsoundboard.html",
+    "url": "games/clsoundboard.html"
+  },
+  {
+    "name": "southparkn64",
+    "file": "clsouthparkn64.html",
+    "url": "games/clsouthparkn64.html"
+  },
+  {
+    "name": "Sovereignoftheskys",
+    "file": "clSovereignoftheskys.html",
+    "url": "games/clSovereignoftheskys.html"
+  },
+  {
+    "name": "spaceharriersms",
+    "file": "clspaceharriersms.html",
+    "url": "games/clspaceharriersms.html"
+  },
+  {
+    "name": "spaceinvade95",
+    "file": "clspaceinvade95.html",
+    "url": "games/clspaceinvade95.html"
+  },
+  {
+    "name": "spaceinvaders",
+    "file": "clspaceinvaders.html",
+    "url": "games/clspaceinvaders.html"
+  },
+  {
+    "name": "spidermanps1",
+    "file": "clspidermanps1.html",
+    "url": "games/clspidermanps1.html"
+  },
+  {
+    "name": "Sports Heads Ice Hockey",
+    "file": "clSportsHeadsIceHockey.html",
+    "url": "games/clSportsHeadsIceHockey.html"
+  },
+  {
+    "name": "sprinter",
+    "file": "clsprinter.html",
+    "url": "games/clsprinter.html"
+  },
+  {
+    "name": "SSF2 Arcade",
+    "file": "clSSF2Arcade.html",
+    "url": "games/clSSF2Arcade.html"
+  },
+  {
+    "name": "SSF2 T Arcade",
+    "file": "clSSF2TArcade.html",
+    "url": "games/clSSF2TArcade.html"
+  },
+  {
+    "name": "starfox",
+    "file": "clstarfox.html",
+    "url": "games/clstarfox.html"
+  },
+  {
+    "name": "starfoxsfx2",
+    "file": "clstarfoxsfx2.html",
+    "url": "games/clstarfoxsfx2.html"
+  },
+  {
+    "name": "stealbrainrotonline",
+    "file": "clstealbrainrotonline.html",
+    "url": "games/clstealbrainrotonline.html"
+  },
+  {
+    "name": "steepdescent",
+    "file": "clsteepdescent.html",
+    "url": "games/clsteepdescent.html"
+  },
+  {
+    "name": "stickmanandguns",
+    "file": "clstickmanandguns.html",
+    "url": "games/clstickmanandguns.html"
+  },
+  {
+    "name": "stickwithit",
+    "file": "clstickwithit.html",
+    "url": "games/clstickwithit.html"
+  },
+  {
+    "name": "stormthehouse2",
+    "file": "clstormthehouse2.html",
+    "url": "games/clstormthehouse2.html"
+  },
+  {
+    "name": "Street Fighter1 Arcade",
+    "file": "clStreetFighter1Arcade.html",
+    "url": "games/clStreetFighter1Arcade.html"
+  },
+  {
+    "name": "streetfighter2",
+    "file": "clstreetfighter2.html",
+    "url": "games/clstreetfighter2.html"
+  },
+  {
+    "name": "Street Fighter2 HF Arcade (2)",
+    "file": "clStreetFighter2HFArcade (2).html",
+    "url": "games/clStreetFighter2HFArcade (2).html"
+  },
+  {
+    "name": "Street Fighter2 HF Arcade (1)",
+    "file": "clStreetFighter2HFArcade(1).html",
+    "url": "games/clStreetFighter2HFArcade(1).html"
+  },
+  {
+    "name": "streetfighteralpha2",
+    "file": "clstreetfighteralpha2.html",
+    "url": "games/clstreetfighteralpha2.html"
+  },
+  {
+    "name": "streetfighteralpha3 (1)",
+    "file": "clstreetfighteralpha3(1).html",
+    "url": "games/clstreetfighteralpha3(1).html"
+  },
+  {
+    "name": "streetfighteralpha3",
+    "file": "clstreetfighteralpha3.html",
+    "url": "games/clstreetfighteralpha3.html"
+  },
+  {
+    "name": "streetsofrage2",
+    "file": "clstreetsofrage2.html",
+    "url": "games/clstreetsofrage2.html"
+  },
+  {
+    "name": "sugaryspire",
+    "file": "clsugaryspire.html",
+    "url": "games/clsugaryspire.html"
+  },
+  {
+    "name": "superbomberman",
+    "file": "clsuperbomberman.html",
+    "url": "games/clsuperbomberman.html"
+  },
+  {
+    "name": "superbomberman2",
+    "file": "clsuperbomberman2.html",
+    "url": "games/clsuperbomberman2.html"
+  },
+  {
+    "name": "superc",
+    "file": "clsuperc.html",
+    "url": "games/clsuperc.html"
+  },
+  {
+    "name": "supercastlevania VI",
+    "file": "clsupercastlevaniaVI.html",
+    "url": "games/clsupercastlevaniaVI.html"
+  },
+  {
+    "name": "superdiagonalmario2",
+    "file": "clsuperdiagonalmario2.html",
+    "url": "games/clsuperdiagonalmario2.html"
+  },
+  {
+    "name": "superdromebugs (1)",
+    "file": "clsuperdromebugs(1).html",
+    "url": "games/clsuperdromebugs(1).html"
+  },
+  {
+    "name": "superdromebugs",
+    "file": "clsuperdromebugs.html",
+    "url": "games/clsuperdromebugs.html"
+  },
+  {
+    "name": "superfallingfred",
+    "file": "clsuperfallingfred.html",
+    "url": "games/clsuperfallingfred.html"
+  },
+  {
+    "name": "superislandadventure",
+    "file": "clsuperislandadventure.html",
+    "url": "games/clsuperislandadventure.html"
+  },
+  {
+    "name": "supermario3mix",
+    "file": "clsupermario3mix.html",
+    "url": "games/clsupermario3mix.html"
+  },
+  {
+    "name": "supermario64",
+    "file": "clsupermario64.html",
+    "url": "games/clsupermario64.html"
+  },
+  {
+    "name": "supermario64ds",
+    "file": "clsupermario64ds.html",
+    "url": "games/clsupermario64ds.html"
+  },
+  {
+    "name": "supermariobros2us",
+    "file": "clsupermariobros2us.html",
+    "url": "games/clsupermariobros2us.html"
+  },
+  {
+    "name": "supermariokart",
+    "file": "clsupermariokart.html",
+    "url": "games/clsupermariokart.html"
+  },
+  {
+    "name": "supermarioland",
+    "file": "clsupermarioland.html",
+    "url": "games/clsupermarioland.html"
+  },
+  {
+    "name": "supermarioland2",
+    "file": "clsupermarioland2.html",
+    "url": "games/clsupermarioland2.html"
+  },
+  {
+    "name": "supermarioland2dx",
+    "file": "clsupermarioland2dx.html",
+    "url": "games/clsupermarioland2dx.html"
+  },
+  {
+    "name": "supermariorpg",
+    "file": "clsupermariorpg.html",
+    "url": "games/clsupermariorpg.html"
+  },
+  {
+    "name": "supermariostarroad",
+    "file": "clsupermariostarroad.html",
+    "url": "games/clsupermariostarroad.html"
+  },
+  {
+    "name": "supermariostarroadretooled",
+    "file": "clsupermariostarroadretooled.html",
+    "url": "games/clsupermariostarroadretooled.html"
+  },
+  {
+    "name": "supermariosunshine64",
+    "file": "clsupermariosunshine64.html",
+    "url": "games/clsupermariosunshine64.html"
+  },
+  {
+    "name": "supernoahsark3 D",
+    "file": "clsupernoahsark3D.html",
+    "url": "games/clsupernoahsark3D.html"
+  },
+  {
+    "name": "Super Punch Out EN",
+    "file": "clSuperPunchOutEN.html",
+    "url": "games/clSuperPunchOutEN.html"
+  },
+  {
+    "name": "superpuzzlefighter2turbo",
+    "file": "clsuperpuzzlefighter2turbo.html",
+    "url": "games/clsuperpuzzlefighter2turbo.html"
+  },
+  {
+    "name": "superpuzzlefighter2turboalt",
+    "file": "clsuperpuzzlefighter2turboalt.html",
+    "url": "games/clsuperpuzzlefighter2turboalt.html"
+  },
+  {
+    "name": "superscribblenauts",
+    "file": "clsuperscribblenauts.html",
+    "url": "games/clsuperscribblenauts.html"
+  },
+  {
+    "name": "supersmashbros",
+    "file": "clsupersmashbros.html",
+    "url": "games/clsupersmashbros.html"
+  },
+  {
+    "name": "superstreetfighter2turbojp",
+    "file": "clsuperstreetfighter2turbojp.html",
+    "url": "games/clsuperstreetfighter2turbojp.html"
+  },
+  {
+    "name": "survivorio",
+    "file": "clsurvivorio.html",
+    "url": "games/clsurvivorio.html"
+  },
+  {
+    "name": "swingforbrainrots",
+    "file": "clswingforbrainrots.html",
+    "url": "games/clswingforbrainrots.html"
+  },
+  {
+    "name": "switch",
+    "file": "clswitch.html",
+    "url": "games/clswitch.html"
+  },
+  {
+    "name": "tabi",
+    "file": "cltabi.html",
+    "url": "games/cltabi.html"
+  },
+  {
+    "name": "tailsadventure",
+    "file": "cltailsadventure.html",
+    "url": "games/cltailsadventure.html"
+  },
+  {
+    "name": "tailsskypatrol",
+    "file": "cltailsskypatrol.html",
+    "url": "games/cltailsskypatrol.html"
+  },
+  {
+    "name": "talespin",
+    "file": "cltalespin.html",
+    "url": "games/cltalespin.html"
+  },
+  {
+    "name": "tallio",
+    "file": "cltallio.html",
+    "url": "games/cltallio.html"
+  },
+  {
+    "name": "tanktrouble",
+    "file": "cltanktrouble.html",
+    "url": "games/cltanktrouble.html"
+  },
+  {
+    "name": "tanukisunset",
+    "file": "cltanukisunset.html",
+    "url": "games/cltanukisunset.html"
+  },
+  {
+    "name": "tapper",
+    "file": "cltapper.html",
+    "url": "games/cltapper.html"
+  },
+  {
+    "name": "tecmobowl",
+    "file": "cltecmobowl.html",
+    "url": "games/cltecmobowl.html"
+  },
+  {
+    "name": "telocation",
+    "file": "cltelocation.html",
+    "url": "games/cltelocation.html"
+  },
+  {
+    "name": "templerun2",
+    "file": "cltemplerun2.html",
+    "url": "games/cltemplerun2.html"
+  },
+  {
+    "name": "tempoverdose",
+    "file": "cltempoverdose.html",
+    "url": "games/cltempoverdose.html"
+  },
+  {
+    "name": "tengentetris",
+    "file": "cltengentetris.html",
+    "url": "games/cltengentetris.html"
+  },
+  {
+    "name": "tennisnes",
+    "file": "cltennisnes.html",
+    "url": "games/cltennisnes.html"
+  },
+  {
+    "name": "tetris64",
+    "file": "cltetris64.html",
+    "url": "games/cltetris64.html"
+  },
+  {
+    "name": "tetrisattack",
+    "file": "cltetrisattack.html",
+    "url": "games/cltetrisattack.html"
+  },
+  {
+    "name": "tetrisgrandmaster2",
+    "file": "cltetrisgrandmaster2.html",
+    "url": "games/cltetrisgrandmaster2.html"
+  },
+  {
+    "name": "thedeadseat",
+    "file": "clthedeadseat.html",
+    "url": "games/clthedeadseat.html"
+  },
+  {
+    "name": "The Lone Ranger",
+    "file": "clTheLoneRanger.html",
+    "url": "games/clTheLoneRanger.html"
+  },
+  {
+    "name": "themepark",
+    "file": "clthemepark.html",
+    "url": "games/clthemepark.html"
+  },
+  {
+    "name": "thepit",
+    "file": "clthepit.html",
+    "url": "games/clthepit.html"
+  },
+  {
+    "name": "The Sun For The Vampire",
+    "file": "clTheSunForTheVampire.html",
+    "url": "games/clTheSunForTheVampire.html"
+  },
+  {
+    "name": "tiberiandawn",
+    "file": "cltiberiandawn.html",
+    "url": "games/cltiberiandawn.html"
+  },
+  {
+    "name": "tmnt2arc",
+    "file": "cltmnt2arc.html",
+    "url": "games/cltmnt2arc.html"
+  },
+  {
+    "name": "tmntturtlesintime",
+    "file": "cltmntturtlesintime.html",
+    "url": "games/cltmntturtlesintime.html"
+  },
+  {
+    "name": "tomodachicollection",
+    "file": "cltomodachicollection.html",
+    "url": "games/cltomodachicollection.html"
+  },
+  {
+    "name": "tonyhawksunderground",
+    "file": "cltonyhawksunderground.html",
+    "url": "games/cltonyhawksunderground.html"
+  },
+  {
+    "name": "toomanytypes",
+    "file": "cltoomanytypes.html",
+    "url": "games/cltoomanytypes.html"
+  },
+  {
+    "name": "touhou4",
+    "file": "cltouhou4.html",
+    "url": "games/cltouhou4.html"
+  },
+  {
+    "name": "touhou5",
+    "file": "cltouhou5.html",
+    "url": "games/cltouhou5.html"
+  },
+  {
+    "name": "towerwizard",
+    "file": "cltowerwizard.html",
+    "url": "games/cltowerwizard.html"
+  },
+  {
+    "name": "toystorygen",
+    "file": "cltoystorygen.html",
+    "url": "games/cltoystorygen.html"
+  },
+  {
+    "name": "tripleplay2000",
+    "file": "cltripleplay2000.html",
+    "url": "games/cltripleplay2000.html"
+  },
+  {
+    "name": "trollfacequest1",
+    "file": "cltrollfacequest1.html",
+    "url": "games/cltrollfacequest1.html"
+  },
+  {
+    "name": "trollfacequest10",
+    "file": "cltrollfacequest10.html",
+    "url": "games/cltrollfacequest10.html"
+  },
+  {
+    "name": "trollfacequest12",
+    "file": "cltrollfacequest12.html",
+    "url": "games/cltrollfacequest12.html"
+  },
+  {
+    "name": "trollfacequest13",
+    "file": "cltrollfacequest13.html",
+    "url": "games/cltrollfacequest13.html"
+  },
+  {
+    "name": "trollfacequest5",
+    "file": "cltrollfacequest5.html",
+    "url": "games/cltrollfacequest5.html"
+  },
+  {
+    "name": "Tuff Client Offline WASM (1)",
+    "file": "clTuff_Client_Offline_WASM(1).html",
+    "url": "games/clTuff_Client_Offline_WASM(1).html"
+  },
+  {
+    "name": "Tuff Client Offline WASM",
+    "file": "clTuff_Client_Offline_WASM.html",
+    "url": "games/clTuff_Client_Offline_WASM.html"
+  },
+  {
+    "name": "tungtungbasics",
+    "file": "cltungtungbasics.html",
+    "url": "games/cltungtungbasics.html"
+  },
+  {
+    "name": "tupertariotros",
+    "file": "cltupertariotros.html",
+    "url": "games/cltupertariotros.html"
+  },
+  {
+    "name": "turokdinosaurhunter",
+    "file": "clturokdinosaurhunter.html",
+    "url": "games/clturokdinosaurhunter.html"
+  },
+  {
+    "name": "ultimatemortalkombat3",
+    "file": "clultimatemortalkombat3.html",
+    "url": "games/clultimatemortalkombat3.html"
+  },
+  {
+    "name": "umjammerlammy",
+    "file": "clumjammerlammy.html",
+    "url": "games/clumjammerlammy.html"
+  },
+  {
+    "name": "undertalelb",
+    "file": "clundertalelb.html",
+    "url": "games/clundertalelb.html"
+  },
+  {
+    "name": "unfairmarioworkquestionmark",
+    "file": "clunfairmarioworkquestionmark.html",
+    "url": "games/clunfairmarioworkquestionmark.html"
+  },
+  {
+    "name": "untitledgoosegame",
+    "file": "cluntitledgoosegame.html",
+    "url": "games/cluntitledgoosegame.html"
+  },
+  {
+    "name": "urbanchampion",
+    "file": "clurbanchampion.html",
+    "url": "games/clurbanchampion.html"
+  },
+  {
+    "name": "usterrush",
+    "file": "clusterrush.html",
+    "url": "games/clusterrush.html"
+  },
+  {
+    "name": "ut15tuffclient",
+    "file": "clut15tuffclient.html",
+    "url": "games/clut15tuffclient.html"
+  },
+  {
+    "name": "vex2",
+    "file": "clvex2.html",
+    "url": "games/clvex2.html"
+  },
+  {
+    "name": "vex3",
+    "file": "clvex3.html",
+    "url": "games/clvex3.html"
+  },
+  {
+    "name": "vex3xmas",
+    "file": "clvex3xmas.html",
+    "url": "games/clvex3xmas.html"
+  },
+  {
+    "name": "vex7",
+    "file": "clvex7.html",
+    "url": "games/clvex7.html"
+  },
+  {
+    "name": "vex8",
+    "file": "clvex8.html",
+    "url": "games/clvex8.html"
+  },
+  {
+    "name": "vibribbon",
+    "file": "clvibribbon.html",
+    "url": "games/clvibribbon.html"
+  },
+  {
+    "name": "volleyball",
+    "file": "clvolleyball.html",
+    "url": "games/clvolleyball.html"
+  },
+  {
+    "name": "vsnonsense",
+    "file": "clvsnonsense.html",
+    "url": "games/clvsnonsense.html"
+  },
+  {
+    "name": "VSSMB",
+    "file": "clVSSMB.html",
+    "url": "games/clVSSMB.html"
+  },
+  {
+    "name": "vvvvvv (1)",
+    "file": "clvvvvvv(1).html",
+    "url": "games/clvvvvvv(1).html"
+  },
+  {
+    "name": "vvvvvv",
+    "file": "clvvvvvv.html",
+    "url": "games/clvvvvvv.html"
+  },
+  {
+    "name": "waluigitacostand",
+    "file": "clwaluigitacostand.html",
+    "url": "games/clwaluigitacostand.html"
+  },
+  {
+    "name": "wariowaretouched",
+    "file": "clwariowaretouched.html",
+    "url": "games/clwariowaretouched.html"
+  },
+  {
+    "name": "waterworks",
+    "file": "clwaterworks.html",
+    "url": "games/clwaterworks.html"
+  },
+  {
+    "name": "wbml",
+    "file": "clwbml.html",
+    "url": "games/clwbml.html"
+  },
+  {
+    "name": "webdashers",
+    "file": "clwebdashers.html",
+    "url": "games/clwebdashers.html"
+  },
+  {
+    "name": "webfishing",
+    "file": "clwebfishing.html",
+    "url": "games/clwebfishing.html"
+  },
+  {
+    "name": "whatamarioworld",
+    "file": "clwhatamarioworld.html",
+    "url": "games/clwhatamarioworld.html"
+  },
+  {
+    "name": "wilywars (1)",
+    "file": "clwilywars(1).html",
+    "url": "games/clwilywars(1).html"
+  },
+  {
+    "name": "wilywars",
+    "file": "clwilywars.html",
+    "url": "games/clwilywars.html"
+  },
+  {
+    "name": "wipeout2097",
+    "file": "clwipeout2097.html",
+    "url": "games/clwipeout2097.html"
+  },
+  {
+    "name": "wipeout2097alt",
+    "file": "clwipeout2097alt.html",
+    "url": "games/clwipeout2097alt.html"
+  },
+  {
+    "name": "worldcup98",
+    "file": "clworldcup98.html",
+    "url": "games/clworldcup98.html"
+  },
+  {
+    "name": "wpnfire",
+    "file": "clwpnfire.html",
+    "url": "games/clwpnfire.html"
+  },
+  {
+    "name": "wweraw2009",
+    "file": "clwweraw2009.html",
+    "url": "games/clwweraw2009.html"
+  },
+  {
+    "name": "wwfattitude",
+    "file": "clwwfattitude.html",
+    "url": "games/clwwfattitude.html"
+  },
+  {
+    "name": "wwfsmackdown2",
+    "file": "clwwfsmackdown2.html",
+    "url": "games/clwwfsmackdown2.html"
+  },
+  {
+    "name": "xevent",
+    "file": "clxevent.html",
+    "url": "games/clxevent.html"
+  },
+  {
+    "name": "xmenarcade",
+    "file": "clxmenarcade.html",
+    "url": "games/clxmenarcade.html"
+  },
+  {
+    "name": "X Men Children Of The Atom Arcade",
+    "file": "clXMenChildrenOfTheAtomArcade.html",
+    "url": "games/clXMenChildrenOfTheAtomArcade.html"
+  },
+  {
+    "name": "X Men VS Street Fighter",
+    "file": "clXMenVSStreetFighter.html",
+    "url": "games/clXMenVSStreetFighter.html"
+  },
+  {
+    "name": "xor",
+    "file": "clxor.html",
+    "url": "games/clxor.html"
+  },
+  {
+    "name": "yarsrevenge",
+    "file": "clyarsrevenge.html",
+    "url": "games/clyarsrevenge.html"
+  },
+  {
+    "name": "yohohoio",
+    "file": "clyohohoio.html",
+    "url": "games/clyohohoio.html"
+  },
+  {
+    "name": "Yoshis Strange Quest",
+    "file": "clYoshisStrangeQuest.html",
+    "url": "games/clYoshisStrangeQuest.html"
+  },
+  {
+    "name": "yourturntodie",
+    "file": "clyourturntodie.html",
+    "url": "games/clyourturntodie.html"
+  },
+  {
+    "name": "yumenikki",
+    "file": "clyumenikki.html",
+    "url": "games/clyumenikki.html"
+  },
+  {
+    "name": "zdoom",
+    "file": "clzdoom.html",
+    "url": "games/clzdoom.html"
+  },
+  {
+    "name": "zelda2thelegendoflink",
+    "file": "clzelda2thelegendoflink.html",
+    "url": "games/clzelda2thelegendoflink.html"
+  },
+  {
+    "name": "zenword",
+    "file": "clzenword.html",
+    "url": "games/clzenword.html"
+  },
+  {
+    "name": "zombiesatemyneighboors",
+    "file": "clzombiesatemyneighboors.html",
+    "url": "games/clzombiesatemyneighboors.html"
+  },
+  {
+    "name": "zuma",
+    "file": "clzuma.html",
+    "url": "games/clzuma.html"
+  },
+  {
+    "name": "dta6",
+    "file": "dta6.html",
+    "url": "games/dta6.html"
+  },
+  {
+    "name": "kimmunicator",
+    "file": "kimmunicator.html",
+    "url": "games/kimmunicator.html"
+  },
+  {
+    "name": "lime",
+    "file": "lime.html",
+    "url": "games/lime.html"
+  },
+  {
+    "name": "lucid",
+    "file": "lucid.html",
+    "url": "games/lucid.html"
+  },
+  {
+    "name": "MINECRAFTTOWERDEFENSE",
+    "file": "MINECRAFTTOWERDEFENSE.html",
+    "url": "games/MINECRAFTTOWERDEFENSE.html"
+  },
+  {
+    "name": "nikehub",
+    "file": "nikehub.html",
+    "url": "games/nikehub.html"
+  },
+  {
+    "name": "redvbluefix",
+    "file": "redvbluefix.html",
+    "url": "games/redvbluefix.html"
+  },
+  {
+    "name": "riddleuneversityfix",
+    "file": "riddleuneversityfix.html",
+    "url": "games/riddleuneversityfix.html"
+  },
+  {
+    "name": "skypack",
+    "file": "skypack.html",
+    "url": "games/skypack.html"
+  },
+  {
+    "name": "snowwhite",
+    "file": "snowwhite.html",
+    "url": "games/snowwhite.html"
+  },
+  {
+    "name": "supremeduelistfix",
+    "file": "supremeduelistfix.html",
+    "url": "games/supremeduelistfix.html"
+  },
+  {
+    "name": "tinyfishing",
+    "file": "tinyfishing.html",
+    "url": "games/tinyfishing.html"
+  },
+  {
+    "name": "unownking",
+    "file": "unownking.html",
+    "url": "games/unownking.html"
+  },
+  {
+    "name": "unpkg",
+    "file": "unpkg.html",
+    "url": "games/unpkg.html"
+  }
+]
